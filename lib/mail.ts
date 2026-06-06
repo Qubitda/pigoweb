@@ -1,6 +1,6 @@
 import nodemailer from "nodemailer"
 
-export type ContactFormData = {
+type ContactFormData = {
   name: string
   email: string
   company?: string
@@ -21,10 +21,6 @@ function getMailConfig() {
   }
 
   return { host, user, pass, port, to, from }
-}
-
-export function isMailConfigured() {
-  return getResendConfig() !== null || getMailConfig() !== null
 }
 
 function getResendConfig() {

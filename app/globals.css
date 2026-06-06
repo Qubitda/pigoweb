@@ -7,7 +7,7 @@
 @theme inline {
   --font-heading: var(--font-sans);
   --font-sans: var(--font-geist-sans), 'Geist Fallback';
-  --font-mono: var(--font-geist-mono), 'Geist Mono Fallback';
+  --font-mono: ui-monospace, 'Cascadia Code', 'Segoe UI Mono', monospace;
   --font-arabic: var(--font-arabic), 'Noto Sans Arabic', sans-serif;
   --font-japanese: var(--font-japanese), 'Hiragino Sans', 'Hiragino Kaku Gothic ProN',
     'Yu Gothic UI', 'Meiryo', 'Noto Sans JP', sans-serif;

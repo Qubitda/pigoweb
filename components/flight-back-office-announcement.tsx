@@ -9,6 +9,7 @@ import {
   getStoredConsent,
 } from "@/lib/cookie-consent"
 import { isFlightBackOfficeAnnouncementEnabled } from "@/lib/product-announcement"
+import { useFocusTrap } from "@/lib/use-focus-trap"
 import { cn } from "@/lib/utils"
 
 const OPEN_DELAY_MS = 800
@@ -16,6 +17,7 @@ const OPEN_DELAY_MS = 800
 export function FlightBackOfficeAnnouncement() {
   const t = useTranslations("announcement.flightBackOffice")
   const titleId = useId()
+  const dialogRef = useRef<HTMLDivElement>(null)
   const closeButtonRef = useRef<HTMLButtonElement>(null)
   const openTimerRef = useRef<number | null>(null)
   const [open, setOpen] = useState(false)
@@ -45,6 +47,8 @@ export function FlightBackOfficeAnnouncement() {
       document.getElementById("ecosystem")?.scrollIntoView({ behavior: "smooth" })
     })
   }, [close])
+
+  useFocusTrap(dialogRef, open, close)
 
   useEffect(() => {
     if (!isFlightBackOfficeAnnouncementEnabled()) return
@@ -95,12 +99,13 @@ export function FlightBackOfficeAnnouncement() {
       role="presentation"
     >
       <div
+        ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
         className={cn(
           "relative w-full max-w-md transition-all duration-300",
-          entered ? "scale-100 opacity-100" : "scale-95 opacity-0"
+          entered ? "opacity-100" : "opacity-0"
         )}
         onClick={(e) => e.stopPropagation()}
       >

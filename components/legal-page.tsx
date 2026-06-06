@@ -4,6 +4,7 @@ import { Header } from "@/components/header"
 import { SiteBrand } from "@/components/site-brand"
 import { Footer } from "@/components/footer"
 import { StructuredData } from "@/components/structured-data"
+import { SkipLink } from "@/components/skip-link"
 import type { LegalPageSlug } from "@/lib/legal-pages"
 
 type Section = {
@@ -18,16 +19,18 @@ type LegalPageProps = {
 
 export async function LegalPage({ locale, slug }: LegalPageProps) {
   const t = await getTranslations({ locale, namespace: `legalPages.${slug}` })
+  const tCommon = await getTranslations({ locale, namespace: "common.a11y" })
   const sections = t.raw("sections") as Section[]
 
   return (
     <>
       <StructuredData locale={locale} legalSlug={slug} />
-      <main className="min-h-screen bg-background">
+      <SkipLink />
+      <main id="main-content" className="min-h-screen bg-background">
       <Header desktopBrand={<SiteBrand />} mobileBrand={<SiteBrand />} />
 
       <article className="mx-auto max-w-3xl px-4 pb-20 pt-24 sm:px-6 sm:pb-24 sm:pt-28 lg:px-8 lg:pt-32">
-        <nav aria-label="Breadcrumb" className="mb-8 text-sm text-muted-foreground">
+        <nav aria-label={tCommon("breadcrumb")} className="mb-8 text-sm text-muted-foreground">
           <ol className="flex flex-wrap items-center gap-2">
             <li>
               <Link href="/" className="hover:text-foreground">

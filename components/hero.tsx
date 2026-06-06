@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useId, useState } from "react"
 import { useTranslations } from "next-intl"
 import { Play } from "lucide-react"
 import { Logo } from "@/components/logo"
@@ -12,6 +12,7 @@ export function Hero() {
   const t = useTranslations("hero")
   const tMeta = useTranslations("meta")
   const [videoOpen, setVideoOpen] = useState(false)
+  const videoDialogId = useId()
   const titleEnd = t("titleEnd")
 
   return (
@@ -34,6 +35,8 @@ export function Hero() {
               <button
                 type="button"
                 onClick={() => setVideoOpen(true)}
+                aria-expanded={videoOpen}
+                aria-controls={videoDialogId}
                 className="mb-5 inline-flex min-h-11 items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-4 py-2.5 text-sm font-medium text-accent transition-colors hover:border-accent/50 hover:bg-accent/15"
               >
                 <Play className="h-3.5 w-3.5 fill-current" />
@@ -55,6 +58,7 @@ export function Hero() {
       </section>
 
       <YoutubeModal
+        id={videoDialogId}
         videoId={heroYoutubeVideoId}
         title={t("watchVideo")}
         subtitle={t("videoSubtitle")}

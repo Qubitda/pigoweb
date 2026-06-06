@@ -50,10 +50,9 @@ export function ProductVideos() {
                   <div className="relative aspect-video overflow-hidden bg-black">
                     <Image
                       src={youtubeThumbnailUrl(video.id)}
-                      alt=""
+                      alt={title}
                       fill
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      unoptimized
                       className="object-cover transition-transform duration-300 group-hover:scale-105"
                     />
                     <span className="absolute inset-0 flex items-center justify-center bg-black/30 transition-colors group-hover:bg-black/20">

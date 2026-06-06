@@ -1,6 +1,10 @@
 {
   "common": {
-    "close": "Cerrar"
+    "close": "Cerrar",
+    "a11y": {
+      "skipToContent": "Ir al contenido principal",
+      "breadcrumb": "Ruta de navegación"
+    }
   },
   "meta": {
     "title": "Pigomass | ERP Turístico y Software de Viajes",
@@ -17,10 +21,10 @@
     "references": "Referencias",
     "faq": "FAQ",
     "videos": "Demos",
-    "language": "Idioma",
     "a11y": {
       "openMenu": "Abrir menú principal",
-      "closeMenu": "Cerrar menú"
+      "closeMenu": "Cerrar menú",
+      "mobileMenu": "Menú de navegación móvil"
     }
   },
   "language": {
@@ -41,12 +45,10 @@
     }
   },
   "hero": {
-    "badge": "Transformación Digital en Turismo",
-    "title": "Soluciones en la nube",
-    "titleHighlight": "para turismo",
-    "titleEnd": "y viajes",
-    "description": "Software ERP turístico en la nube para operadores turísticos, agencias de viajes y empresas DMC.",
-    "getStarted": "Comenzar",
+    "title": "Software ERP Turístico",
+    "titleHighlight": "para Operadores y Agencias de Viajes",
+    "titleEnd": "",
+    "description": "Software ERP turístico en la nube para operadores turísticos, agencias de viajes y empresas DMC. Reservas, operaciones y finanzas en una sola plataforma.",
     "watchVideo": "Ver Video de Presentación",
     "videoSubtitle": "Descubre la tecnología de Pigomass y las capacidades de la plataforma."
   },
@@ -144,9 +146,7 @@
         "title": "BI y Reportes",
         "description": "Toma decisiones basadas en datos con informes detallados y análisis de inteligencia empresarial."
       }
-    },
-    "allModules": "Todos los Módulos",
-    "moduleList": ["CRM", "Recursos Humanos", "Gestión de Proyectos", "Encuestas", "Cotización", "Contrato", "Reservas", "Operaciones", "Factura", "Contabilidad", "Cobros", "Conciliación de Facturas", "Reportes", "B2B", "B2C"]
+    }
   },
   "solutions": {
     "title": "Nuestras Soluciones",
@@ -212,6 +212,7 @@
         "RATE_LIMITED": "Demasiadas solicitudes. Espere un momento e inténtelo de nuevo.",
         "TURNSTILE_REQUIRED": "Complete la verificación de seguridad.",
         "TURNSTILE_FAILED": "La verificación de seguridad falló. Inténtelo de nuevo.",
+        "TURNSTILE_MISCONFIGURED": "El formulario de contacto no está disponible temporalmente. Escriba a sales@pigomass.com.",
         "SEND_FAILED": "No se pudo enviar el mensaje. Inténtelo de nuevo o escriba a sales@pigomass.com."
       }
     },
@@ -262,10 +263,6 @@
       "travelAgency": "Software para Agencias de Viajes"
     },
     "company": {
-      "title": "Empresa",
-      "about": "Sobre Nosotros",
-      "careers": "Carreras",
-      "blog": "Blog",
       "contact": "Contacto"
     },
     "resources": {
@@ -274,11 +271,9 @@
       "ecosystem": "Ecosistema",
       "references": "Referencias",
       "videos": "Demos de producto",
-      "solutions": "Soluciones",
-      "contact": "Contacto"
+      "solutions": "Soluciones"
     },
     "legal": {
-      "title": "Legal",
       "privacy": "Política de Privacidad",
       "terms": "Términos de Servicio",
       "cookies": "Política de Cookies"

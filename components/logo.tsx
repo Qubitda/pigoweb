@@ -1,7 +1,7 @@
 import Image from "next/image"
 import { cn } from "@/lib/utils"
 
-/** Brand assets in /public — sourced from /image */
+/** Brand assets in /public */
 export const brandAssets = {
   cloud: "/logo-cloud.png",
   icon: "/logo-icon.png",
@@ -26,6 +26,14 @@ const sizeClasses = {
 
 const imageBlend = "object-contain [mix-blend-mode:lighten]"
 
+/** Intrinsic dimensions aligned to CSS display size (unoptimized PNGs). */
+const intrinsicSizes = {
+  icon: { width: 36, height: 36 },
+  hero: { width: 144, height: 144 },
+  header: { width: 180, height: 48 },
+  footer: { width: 180, height: 52 },
+} as const
+
 export function Logo({
   variant = "full",
   size = "header",
@@ -34,12 +42,13 @@ export function Logo({
   alt = "Pigomass",
 }: LogoProps) {
   if (variant === "icon") {
+    const dims = intrinsicSizes.icon
     return (
       <Image
         src={brandAssets.icon}
         alt={alt}
-        width={890}
-        height={825}
+        width={dims.width}
+        height={dims.height}
         className={cn(sizeClasses.icon, imageBlend, className)}
         priority={priority}
         unoptimized
@@ -48,12 +57,13 @@ export function Logo({
   }
 
   if (variant === "cloud") {
+    const dims = size === "hero" ? intrinsicSizes.hero : intrinsicSizes.icon
     return (
       <Image
         src={brandAssets.cloud}
         alt={alt}
-        width={890}
-        height={825}
+        width={dims.width}
+        height={dims.height}
         className={cn(
           sizeClasses[size === "hero" ? "hero" : "icon"],
           imageBlend,
@@ -67,13 +77,19 @@ export function Logo({
   }
 
   const src = variant === "stacked" ? brandAssets.stacked : brandAssets.full
+  const dims =
+    size === "footer"
+      ? intrinsicSizes.footer
+      : size === "hero"
+        ? intrinsicSizes.hero
+        : intrinsicSizes.header
 
   return (
     <Image
       src={src}
       alt={alt}
-      width={890}
-      height={825}
+      width={dims.width}
+      height={dims.height}
       className={cn(sizeClasses[size], imageBlend, className)}
       priority={priority}
       unoptimized

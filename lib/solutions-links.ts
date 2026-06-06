@@ -1,7 +1,7 @@
 import type { SeoPageSlug } from "@/lib/seo-pages"
 import { seoPagePath } from "@/lib/seo-pages"
 
-export const SOLUTION_CARD_LINKS: Record<
+const SOLUTION_CARD_LINKS: Record<
   string,
   { type: "page"; slug: SeoPageSlug } | { type: "anchor"; href: string }
 > = {

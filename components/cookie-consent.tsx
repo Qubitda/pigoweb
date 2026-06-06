@@ -1,6 +1,7 @@
 "use client"
 
-import { useEffect, useState } from "react"
+import { useEffect, useRef, useState } from "react"
+import { useFocusTrap } from "@/lib/use-focus-trap"
 import { useTranslations } from "next-intl"
 import { Link } from "@/i18n/navigation"
 import { Button } from "@/components/ui/button"
@@ -14,6 +15,9 @@ import {
 export function CookieConsent() {
   const t = useTranslations("cookies.banner")
   const [visible, setVisible] = useState(false)
+  const bannerRef = useRef<HTMLDivElement>(null)
+
+  useFocusTrap(bannerRef, visible)
 
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
@@ -37,7 +41,9 @@ export function CookieConsent() {
 
   return (
     <div
+      ref={bannerRef}
       role="dialog"
+      aria-modal="true"
       aria-labelledby="cookie-consent-title"
       aria-describedby="cookie-consent-description"
       className="fixed inset-x-0 bottom-0 z-50 border-t border-border bg-card/95 p-4 shadow-lg backdrop-blur-sm sm:p-6"

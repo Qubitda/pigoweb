@@ -3,6 +3,7 @@ type RateLimitEntry = {
   resetAt: number
 }
 
+/** In-memory only — resets on serverless cold starts; use Redis/KV for production hardening. */
 const store = new Map<string, RateLimitEntry>()
 
 const WINDOW_MS = 15 * 60 * 1000

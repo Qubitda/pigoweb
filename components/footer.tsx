@@ -1,15 +1,13 @@
-"use client"
-
-import { useTranslations } from "next-intl"
+import { getTranslations } from "next-intl/server"
 import { Link } from "@/i18n/navigation"
 import { Logo } from "@/components/logo"
-import { LanguageSwitcher } from "@/components/language-switcher"
+import { FooterLanguageSwitcher } from "@/components/footer-language-switcher"
 import { socialLinks } from "@/lib/videos"
 
-export function Footer() {
-  const t = useTranslations("footer")
-  const tMeta = useTranslations("meta")
-  const tLanguage = useTranslations("language")
+export async function Footer() {
+  const t = await getTranslations("footer")
+  const tMeta = await getTranslations("meta")
+  const tLanguage = await getTranslations("language")
 
   return (
     <footer className="border-t border-border bg-background">
@@ -56,7 +54,7 @@ export function Footer() {
                 {tLanguage("label")}
               </h3>
               <div className="mt-3">
-                <LanguageSwitcher variant="footer" />
+                <FooterLanguageSwitcher />
               </div>
             </div>
           </div>
@@ -93,7 +91,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold text-foreground">{t("company.title")}</h3>
+            <h3 className="text-sm font-semibold text-foreground">{t("resources.title")}</h3>
             <ul className="mt-4 space-y-3">
               <li>
                 <Link href="/#ecosystem" className="text-sm text-muted-foreground transition-colors hover:text-foreground">

@@ -1,6 +1,7 @@
 "use client"
 
-import { useEffect, useState, type ReactNode } from "react"
+import { useEffect, useRef, useState, type ReactNode } from "react"
+import { useFocusTrap } from "@/lib/use-focus-trap"
 import { useTranslations } from "next-intl"
 import { Menu, X } from "lucide-react"
 import { Link } from "@/i18n/navigation"
@@ -19,6 +20,9 @@ export function Header({ desktopBrand, mobileBrand }: HeaderProps) {
   const t = useTranslations("header")
   const tLanguage = useTranslations("language")
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+  const mobileMenuRef = useRef<HTMLDivElement>(null)
+
+  useFocusTrap(mobileMenuRef, mobileMenuOpen, () => setMobileMenuOpen(false))
 
   const navigation = [
     { name: t("ecosystem"), href: "/#ecosystem" },
@@ -49,7 +53,7 @@ export function Header({ desktopBrand, mobileBrand }: HeaderProps) {
   }, [mobileMenuOpen])
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 border-b border-border/60 bg-background/95 backdrop-blur-md supports-[padding:max(0px)]:pt-[env(safe-area-inset-top)]">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-border/60 bg-background/95 backdrop-blur-md supports-[padding:max(0px)]:pt-[env(safe-area-inset-top)]">
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:h-[4.25rem] lg:px-8">
         <div className="flex min-w-0 shrink-0 lg:flex-1">{desktopBrand}</div>
 
@@ -101,7 +105,13 @@ export function Header({ desktopBrand, mobileBrand }: HeaderProps) {
             onClick={() => setMobileMenuOpen(false)}
             aria-hidden="true"
           />
-          <div className="fixed inset-y-0 end-0 z-[100] w-full max-w-sm overflow-y-auto bg-background px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:px-6">
+          <div
+            ref={mobileMenuRef}
+            role="dialog"
+            aria-modal="true"
+            aria-label={t("a11y.mobileMenu")}
+            className="fixed inset-y-0 end-0 z-[100] w-full max-w-sm overflow-y-auto bg-background px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:px-6"
+          >
             <div className="flex items-center justify-between gap-4">
               <div className="min-w-0">{mobileBrand}</div>
               <button

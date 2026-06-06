@@ -1,24 +1,25 @@
 import type { Metadata, Viewport } from 'next'
-import { Geist, Geist_Mono, Noto_Sans_Arabic, Noto_Sans_JP } from 'next/font/google'
+import { Geist, Noto_Sans_Arabic, Noto_Sans_JP } from 'next/font/google'
 import { getLocale } from 'next-intl/server'
 import { localeDirections, type Locale } from '@/i18n/config'
 import { siteUrl } from '@/lib/site'
 import './globals.css'
 
-const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] })
-const geistMono = Geist_Mono({
-  variable: '--font-geist-mono',
+const geistSans = Geist({
+  variable: '--font-geist-sans',
   subsets: ['latin'],
+  display: 'swap',
 })
 const notoArabic = Noto_Sans_Arabic({
   variable: '--font-arabic',
   subsets: ['arabic'],
-  weight: ['400', '500', '600', '700'],
+  weight: ['400', '700'],
+  display: 'swap',
 })
 const notoJapanese = Noto_Sans_JP({
   variable: '--font-japanese',
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+  weight: ['400', '700'],
   preload: false,
   display: 'swap',
   fallback: [
@@ -29,6 +30,12 @@ const notoJapanese = Noto_Sans_JP({
     'sans-serif',
   ],
 })
+
+function localeFontVariables(locale: Locale) {
+  if (locale === 'ar') return notoArabic.variable
+  if (locale === 'ja') return notoJapanese.variable
+  return geistSans.variable
+}
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -80,8 +87,12 @@ export default async function RootLayout({
       lang={locale}
       dir={dir}
       suppressHydrationWarning
-      className={`${geistSans.variable} ${geistMono.variable} ${notoArabic.variable} ${notoJapanese.variable} bg-background`}
+      className={`${localeFontVariables(locale as Locale)} bg-background`}
     >
+      <head>
+        <link rel="preconnect" href="https://i.ytimg.com" />
+        <link rel="dns-prefetch" href="https://challenges.cloudflare.com" />
+      </head>
       <body
         className="font-sans antialiased"
         style={{ fontFamily }}

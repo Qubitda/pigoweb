@@ -8,7 +8,8 @@ export function isTurnstileTestKey(siteKey?: string) {
   return key.startsWith("1x00000000000000000000")
 }
 
-export function isTurnstileActive() {
+/** Site key is set and not a Cloudflare test key. */
+export function isTurnstileRequired() {
   const siteKey = getTurnstileSiteKey()
   return Boolean(siteKey && !isTurnstileTestKey(siteKey))
 }
@@ -17,6 +18,10 @@ export function isTurnstileConfigured() {
   const siteKey = getTurnstileSiteKey()
   const secret = process.env.TURNSTILE_SECRET_KEY?.trim()
   return Boolean(siteKey && secret && !isTurnstileTestKey(siteKey))
+}
+
+export function hasTurnstileSecret() {
+  return Boolean(process.env.TURNSTILE_SECRET_KEY?.trim())
 }
 
 type TurnstileVerifyResponse = {

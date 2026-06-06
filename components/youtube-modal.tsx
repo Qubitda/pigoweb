@@ -1,11 +1,13 @@
 "use client"
 
 import { useEffect, useId, useRef } from "react"
+import { useFocusTrap } from "@/lib/use-focus-trap"
 import { useTranslations } from "next-intl"
 import { X } from "lucide-react"
 import { youtubeEmbedUrl } from "@/lib/videos"
 
 type YoutubeModalProps = {
+  id?: string
   videoId: string
   title: string
   subtitle?: string
@@ -14,6 +16,7 @@ type YoutubeModalProps = {
 }
 
 export function YoutubeModal({
+  id,
   videoId,
   title,
   subtitle,
@@ -22,7 +25,10 @@ export function YoutubeModal({
 }: YoutubeModalProps) {
   const t = useTranslations("common")
   const titleId = useId()
+  const dialogRef = useRef<HTMLDivElement>(null)
   const closeButtonRef = useRef<HTMLButtonElement>(null)
+
+  useFocusTrap(dialogRef, open, onClose)
 
   useEffect(() => {
     if (!open) return
@@ -52,6 +58,8 @@ export function YoutubeModal({
       role="presentation"
     >
       <div
+        ref={dialogRef}
+        id={id}
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}

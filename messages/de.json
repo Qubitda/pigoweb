@@ -1,6 +1,10 @@
 {
   "common": {
-    "close": "Schließen"
+    "close": "Schließen",
+    "a11y": {
+      "skipToContent": "Zum Hauptinhalt springen",
+      "breadcrumb": "Brotkrumen-Navigation"
+    }
   },
   "meta": {
     "title": "Pigomass | Tourismus-ERP & Reisesoftware",
@@ -17,10 +21,10 @@
     "references": "Referenzen",
     "faq": "FAQ",
     "videos": "Demos",
-    "language": "Sprache",
     "a11y": {
       "openMenu": "Hauptmenü öffnen",
-      "closeMenu": "Menü schließen"
+      "closeMenu": "Menü schließen",
+      "mobileMenu": "Mobiles Navigationsmenü"
     }
   },
   "language": {
@@ -41,12 +45,10 @@
     }
   },
   "hero": {
-    "badge": "Digitale Transformation im Tourismus",
-    "title": "Cloud-basierte",
-    "titleHighlight": "Tourismus- und Reise",
-    "titleEnd": "Lösungen",
-    "description": "Cloudbasierte Tourismus-ERP-Software für Reiseveranstalter, Reisebüros und DMC-Unternehmen.",
-    "getStarted": "Jetzt starten",
+    "title": "Tourismus-ERP-Software",
+    "titleHighlight": "für Reiseveranstalter & Reisebüros",
+    "titleEnd": "",
+    "description": "Cloudbasierte Tourismus-ERP-Software für Reiseveranstalter, Reisebüros und DMC-Unternehmen. Reservierung, Operationen und Finanzen in einer Plattform.",
     "watchVideo": "Einführungsvideo ansehen",
     "videoSubtitle": "Entdecken Sie die Pigomass-Technologie und Plattformfunktionen."
   },
@@ -144,9 +146,7 @@
         "title": "BI & Reporting",
         "description": "Treffen Sie datenbasierte Entscheidungen mit detaillierten Berichten und Business-Intelligence-Analysen."
       }
-    },
-    "allModules": "Alle Module",
-    "moduleList": ["CRM", "Personalwesen", "Projektmanagement", "Umfragen", "Angebote", "Verträge", "Reservierung", "Operationen", "Rechnung", "Buchhaltung", "Zahlungseingänge", "Rechnungsabgleich", "Reporting", "B2B", "B2C"]
+    }
   },
   "solutions": {
     "title": "Unsere Lösungen",
@@ -212,6 +212,7 @@
         "RATE_LIMITED": "Zu viele Anfragen. Bitte warten Sie einen Moment und versuchen Sie es erneut.",
         "TURNSTILE_REQUIRED": "Bitte schließen Sie die Sicherheitsprüfung ab.",
         "TURNSTILE_FAILED": "Sicherheitsprüfung fehlgeschlagen. Bitte versuchen Sie es erneut.",
+        "TURNSTILE_MISCONFIGURED": "Das Kontaktformular ist vorübergehend nicht verfügbar. Bitte schreiben Sie an sales@pigomass.com.",
         "SEND_FAILED": "Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie an sales@pigomass.com."
       }
     },
@@ -262,10 +263,6 @@
       "travelAgency": "Reisebüro-Software"
     },
     "company": {
-      "title": "Unternehmen",
-      "about": "Über uns",
-      "careers": "Karriere",
-      "blog": "Blog",
       "contact": "Kontakt"
     },
     "resources": {
@@ -274,11 +271,9 @@
       "ecosystem": "Ökosystem",
       "references": "Referenzen",
       "videos": "Produktdemos",
-      "solutions": "Lösungen",
-      "contact": "Kontakt"
+      "solutions": "Lösungen"
     },
     "legal": {
-      "title": "Rechtliches",
       "privacy": "Datenschutz",
       "terms": "Nutzungsbedingungen",
       "cookies": "Cookie-Richtlinie"

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next"
 import { defaultLocale, locales, localeHrefLang } from "@/i18n/config"
-import { absoluteUrl } from "@/lib/site"
+import { absoluteUrl, siteLastUpdated } from "@/lib/site"
 import { SEO_PAGE_SLUGS, seoPagePath } from "@/lib/seo-pages"
 import { LEGAL_PAGE_SLUGS, legalPagePath } from "@/lib/legal-pages"
 
@@ -13,7 +13,7 @@ function buildLanguageAlternates(path = "") {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date()
+  const lastModified = siteLastUpdated
   const entries: MetadataRoute.Sitemap = []
 
   for (const locale of locales) {

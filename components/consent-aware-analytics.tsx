@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react"
 import { Analytics } from "@vercel/analytics/next"
+import { GoogleAnalytics } from "@/components/google-analytics"
 import {
   COOKIE_CONSENT_EVENT,
   hasAnalyticsConsent,
@@ -22,5 +23,10 @@ export function ConsentAwareAnalytics() {
 
   if (process.env.NODE_ENV !== "production" || !enabled) return null
 
-  return <Analytics />
+  return (
+    <>
+      <Analytics />
+      <GoogleAnalytics />
+    </>
+  )
 }

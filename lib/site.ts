@@ -6,6 +6,9 @@ export const siteUrl =
 
 export const siteName = "Pigomass"
 
+/** Content last updated — used for sitemap lastModified. */
+export const siteLastUpdated = new Date("2026-06-01")
+
 export const contactEmail = "sales@pigomass.com"
 
 export const contactPhone = "+905326152066"

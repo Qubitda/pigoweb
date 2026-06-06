@@ -9,13 +9,13 @@ import {
   TurnstileField,
   type TurnstileHandle,
 } from "@/components/turnstile-widget"
-import { getTurnstileSiteKey, isTurnstileActive } from "@/lib/turnstile"
+import { getTurnstileSiteKey, isTurnstileRequired } from "@/lib/turnstile"
 import { cn } from "@/lib/utils"
 
 type FormStatus = "idle" | "loading" | "success" | "error"
 
 const turnstileSiteKey = getTurnstileSiteKey()
-const turnstileEnabled = isTurnstileActive()
+const turnstileEnabled = isTurnstileRequired()
 
 export function Contact() {
   const t = useTranslations("contact")
@@ -108,6 +108,7 @@ export function Contact() {
     "RATE_LIMITED",
     "TURNSTILE_REQUIRED",
     "TURNSTILE_FAILED",
+    "TURNSTILE_MISCONFIGURED",
     "SEND_FAILED",
   ] as const
 
@@ -280,13 +281,21 @@ export function Contact() {
               </p>
 
               {status === "success" && (
-                <p className="rounded-lg border border-accent/30 bg-accent/10 px-4 py-3 text-sm text-foreground">
+                <p
+                  role="status"
+                  aria-live="polite"
+                  className="rounded-lg border border-accent/30 bg-accent/10 px-4 py-3 text-sm text-foreground"
+                >
                   {t("form.success")}
                 </p>
               )}
 
               {status === "error" && errorMessage && (
-                <p className="rounded-lg border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm text-foreground">
+                <p
+                  role="alert"
+                  aria-live="assertive"
+                  className="rounded-lg border border-destructive/30 bg-destructive/10 px-4 py-3 text-sm text-foreground"
+                >
                   {errorMessage}
                 </p>
               )}

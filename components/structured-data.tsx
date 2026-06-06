@@ -12,6 +12,7 @@ import {
   heroYoutubeVideoId,
   productYoutubeVideos,
   socialLinks,
+  videoUploadDates,
   youtubeEmbedUrl,
   youtubeThumbnailUrl,
   youtubeWatchUrl,
@@ -107,6 +108,23 @@ export async function StructuredData({
       ],
     },
     {
+      "@type": "LocalBusiness",
+      "@id": `${siteUrl}/#localbusiness`,
+      name: siteName,
+      url: siteUrl,
+      image: `${siteUrl}${brandAssets.full}`,
+      telephone: contactPhone,
+      email: contactEmail,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Istanbul",
+        addressCountry: "TR",
+      },
+      parentOrganization: { "@id": `${siteUrl}/#organization` },
+      areaServed: "Worldwide",
+      priceRange: "$$",
+    },
+    {
       "@type": "WebSite",
       "@id": `${siteUrl}/#website`,
       url: siteUrl,
@@ -146,7 +164,14 @@ export async function StructuredData({
         url: absoluteUrl(loc, "#contact"),
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        description: "Contact for pricing — introductory offer from $50/user/month",
+        price: "50",
+        priceSpecification: {
+          "@type": "UnitPriceSpecification",
+          price: "50",
+          priceCurrency: "USD",
+          unitText: "user/month",
+        },
+        description: "Introductory offer from $50/user/month — contact for a demo",
       },
       provider: { "@id": `${siteUrl}/#organization` },
       featureList: [
@@ -224,7 +249,7 @@ export async function StructuredData({
       description: pageDescription,
       contentUrl: youtubeWatchUrl(heroYoutubeVideoId),
       embedUrl: youtubeEmbedUrl(heroYoutubeVideoId),
-      uploadDate: "2026-01-01",
+      uploadDate: videoUploadDates.presentation,
       thumbnailUrl: youtubeThumbnailUrl(heroYoutubeVideoId),
     })
 

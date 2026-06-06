@@ -1,6 +1,4 @@
-"use client"
-
-import { useTranslations } from "next-intl"
+import { getTranslations } from "next-intl/server"
 import { 
   Plane, 
   Users, 
@@ -19,8 +17,8 @@ const featureIcons = {
   reporting: BarChart3
 }
 
-export function Features() {
-  const t = useTranslations('features')
+export async function Features() {
+  const t = await getTranslations("features")
   
   const featureKeys = ['reservation', 'operations', 'crm', 'quotation', 'finance', 'reporting'] as const
 

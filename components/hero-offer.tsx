@@ -50,7 +50,7 @@ export function HeroOffer({ className }: { className?: string }) {
 
           <div className="mt-4 flex min-h-11 items-center justify-center gap-2 rounded-xl bg-accent px-5 py-3 text-center text-sm font-bold text-white shadow-lg transition-colors sm:mt-5 sm:justify-between md:group-hover:bg-[#4ab8db]">
             <span>{t("cta")}</span>
-            <ArrowRight className="h-4 w-4 shrink-0 transition-transform md:group-hover:translate-x-0.5" />
+            <ArrowRight className="h-4 w-4 shrink-0 transition-transform md:group-hover:translate-x-0.5 rtl:rotate-180 rtl:md:group-hover:-translate-x-0.5" />
           </div>
 
           <p className="mt-2 text-center text-xs leading-relaxed text-muted-foreground/70 sm:mt-3 sm:text-start">

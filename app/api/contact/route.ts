@@ -1,7 +1,11 @@
 import { NextResponse } from "next/server"
 import { sendContactEmail } from "@/lib/mail"
 import { checkRateLimit } from "@/lib/rate-limit"
-import { isTurnstileConfigured, verifyTurnstileToken } from "@/lib/turnstile"
+import {
+  hasTurnstileSecret,
+  isTurnstileRequired,
+  verifyTurnstileToken,
+} from "@/lib/turnstile"
 
 type ContactPayload = {
   name?: string
@@ -43,7 +47,14 @@ export async function POST(request: Request) {
       return NextResponse.json({ success: true })
     }
 
-    if (isTurnstileConfigured()) {
+    if (isTurnstileRequired()) {
+      if (!hasTurnstileSecret()) {
+        return NextResponse.json(
+          { error: "TURNSTILE_MISCONFIGURED" },
+          { status: 503 }
+        )
+      }
+
       const turnstileToken = body.turnstileToken?.trim()
       if (!turnstileToken) {
         return NextResponse.json({ error: "TURNSTILE_REQUIRED" }, { status: 400 })

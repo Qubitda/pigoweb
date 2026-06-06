@@ -18,6 +18,20 @@ export const productYoutubeVideos = [
 
 export type ProductVideoKey = (typeof productYoutubeVideos)[number]["key"]
 
+/** ISO 8601 upload dates for VideoObject schema — update when videos are replaced. */
+export const videoUploadDates: Record<
+  ProductVideoKey | "presentation",
+  string
+> = {
+  presentation: "2024-06-15",
+  reservationOps: "2024-08-01",
+  smartGuide: "2024-09-10",
+  quotation: "2024-10-05",
+  contract: "2024-11-12",
+  guideAdvance: "2025-01-20",
+  fpb: "2025-03-08",
+}
+
 /** English titles for video sitemap (locale-neutral crawl metadata) */
 export const videoSeoTitles: Record<
   ProductVideoKey | "presentation",

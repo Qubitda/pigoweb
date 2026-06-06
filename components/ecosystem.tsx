@@ -1,7 +1,5 @@
-"use client"
-
 import Image from "next/image"
-import { useTranslations } from "next-intl"
+import { getTranslations } from "next-intl/server"
 import { Link } from "@/i18n/navigation"
 import { Check, Plane, Smartphone } from "lucide-react"
 import { buttonVariants } from "@/components/ui/button"
@@ -12,17 +10,20 @@ const productKeys = ["smartGuide", "pigomass", "flightBackOffice"] as const
 
 type ProductKey = (typeof productKeys)[number]
 
-const productLogos: Partial<Record<ProductKey, { src: string; width: number; height: number; alt: string }>> = {
-  pigomass: {
-    src: brandAssets.cloud,
-    width: 890,
-    height: 825,
-    alt: "Pigomass logo",
-  },
-}
+export async function Ecosystem() {
+  const t = await getTranslations("ecosystem")
+  const tMeta = await getTranslations("meta")
 
-export function Ecosystem() {
-  const t = useTranslations("ecosystem")
+  const productLogos: Partial<
+    Record<ProductKey, { src: string; width: number; height: number; alt: string }>
+  > = {
+    pigomass: {
+      src: brandAssets.cloud,
+      width: 890,
+      height: 825,
+      alt: tMeta("logoAlt"),
+    },
+  }
   const benefits = t.raw("why.benefits") as string[]
 
   return (

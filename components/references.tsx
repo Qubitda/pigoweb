@@ -1,7 +1,5 @@
-"use client"
-
 import Image from "next/image"
-import { useTranslations } from "next-intl"
+import { getTranslations } from "next-intl/server"
 import { cn } from "@/lib/utils"
 
 type Partner = {
@@ -28,8 +26,8 @@ const partners: Partner[] = [
     key: "his",
     name: "H.I.S Global",
     logo: "/references/his-white.png",
-    logoWidth: 750,
-    logoHeight: 261,
+    logoWidth: 160,
+    logoHeight: 56,
     whiteLogo: true,
     url: "https://www.hisglobal.com.tr/tr",
   },
@@ -68,19 +66,19 @@ const partners: Partner[] = [
 
 /** Açık renkli logolar — gümüş mono ton */
 const partnerLogoClass =
-  "max-h-9 w-auto max-w-[148px] object-contain object-center sm:max-h-10 sm:max-w-[160px] opacity-75 mix-blend-lighten grayscale brightness-110 transition-all duration-300 group-hover:opacity-100 group-hover:brightness-125 group-hover:drop-shadow-[0_0_12px_rgba(91,196,233,0.18)]"
+  "h-9 w-auto max-w-[148px] object-contain object-center sm:h-10 sm:max-w-[160px] opacity-75 mix-blend-lighten grayscale brightness-110 transition-all duration-300 group-hover:opacity-100 group-hover:brightness-125 group-hover:drop-shadow-[0_0_12px_rgba(91,196,233,0.18)]"
 
 /** Beyaz logo dosyaları — doğrudan mix-blend-lighten, grayscale yok */
 const partnerLogoWhiteClass =
-  "max-h-9 w-auto max-w-[148px] object-contain object-center sm:max-h-10 sm:max-w-[160px] opacity-90 mix-blend-lighten transition-all duration-300 group-hover:opacity-100 group-hover:drop-shadow-[0_0_12px_rgba(91,196,233,0.18)]"
+  "h-9 w-auto max-w-[148px] object-contain object-center sm:h-10 sm:max-w-[160px] opacity-90 mix-blend-lighten transition-all duration-300 group-hover:opacity-100 group-hover:drop-shadow-[0_0_12px_rgba(91,196,233,0.18)]"
 
 function partnerLogoClassName(partner: Partner) {
   if (partner.whiteLogo) return partnerLogoWhiteClass
   return partnerLogoClass
 }
 
-export function References() {
-  const t = useTranslations("references")
+export async function References() {
+  const t = await getTranslations("references")
 
   return (
     <section id="references" className="relative border-y border-border/60 bg-muted/30 py-16 sm:py-20 lg:py-32">
@@ -111,7 +109,6 @@ export function References() {
                 width={partner.logoWidth}
                 height={partner.logoHeight}
                 className={partnerLogoClassName(partner)}
-                sizes="(max-width: 640px) 130px, 160px"
                 unoptimized
               />
             )

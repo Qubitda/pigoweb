@@ -1,6 +1,10 @@
 {
   "common": {
-    "close": "Kapat"
+    "close": "Kapat",
+    "a11y": {
+      "skipToContent": "Ana içeriğe geç",
+      "breadcrumb": "Konum"
+    }
   },
   "meta": {
     "title": "Pigomass | Turizm ERP ve Seyahat Yazılımı",
@@ -17,10 +21,10 @@
     "references": "Referanslar",
     "faq": "SSS",
     "videos": "Demolar",
-    "language": "Dil",
     "a11y": {
       "openMenu": "Ana menüyü aç",
-      "closeMenu": "Menüyü kapat"
+      "closeMenu": "Menüyü kapat",
+      "mobileMenu": "Mobil gezinme menüsü"
     }
   },
   "language": {
@@ -41,12 +45,10 @@
     }
   },
   "hero": {
-    "badge": "Turizm Sektörünün Dijital Dönüşümü",
-    "title": "Bulut Tabanlı",
-    "titleHighlight": "Turizm ve Seyahat",
-    "titleEnd": "Çözümleri",
-    "description": "Tur operatörleri, seyahat acenteleri ve DMC'ler için bulut tabanlı turizm ERP yazılımı.",
-    "getStarted": "Demo al — $50/kullanıcıdan",
+    "title": "Turizm ERP Yazılımı",
+    "titleHighlight": "Tur Operatörleri ve Seyahat Acenteleri İçin",
+    "titleEnd": "",
+    "description": "Tur operatörleri, seyahat acenteleri ve DMC'ler için bulut tabanlı turizm ERP yazılımı. Rezervasyon, operasyon ve finans tek platformda.",
     "watchVideo": "Tanıtım Videosunu İzle",
     "videoSubtitle": "Pigomass teknolojisini ve platform yeteneklerini keşfedin."
   },
@@ -144,9 +146,7 @@
         "title": "BI & Raporlama",
         "description": "Detaylı raporlar ve iş zekası analizleri ile veri odaklı kararlar alın."
       }
-    },
-    "allModules": "Tüm Modüller",
-    "moduleList": ["CRM", "İnsan Kaynakları", "Proje Yönetimi", "Anket", "Teklif", "Sözleşme", "Rezervasyon", "Operasyon", "Fatura", "Muhasebe", "Tahsilat", "Fatura Eşleştirme", "Raporlama", "B2B", "B2C"]
+    }
   },
   "solutions": {
     "title": "Çözümlerimiz",
@@ -212,6 +212,7 @@
         "RATE_LIMITED": "Çok fazla istek gönderdiniz. Lütfen bir süre bekleyip tekrar deneyin.",
         "TURNSTILE_REQUIRED": "Lütfen güvenlik doğrulamasını tamamlayın.",
         "TURNSTILE_FAILED": "Güvenlik doğrulaması başarısız. Lütfen tekrar deneyin.",
+        "TURNSTILE_MISCONFIGURED": "İletişim formu geçici olarak kullanılamıyor. Lütfen sales@pigomass.com adresine yazın.",
         "SEND_FAILED": "Mesaj gönderilemedi. Lütfen tekrar deneyin veya sales@pigomass.com adresine yazın."
       }
     },
@@ -262,10 +263,6 @@
       "travelAgency": "Seyahat Acentesi Yazılımı"
     },
     "company": {
-      "title": "Şirket",
-      "about": "Hakkımızda",
-      "careers": "Kariyer",
-      "blog": "Blog",
       "contact": "İletişim"
     },
     "resources": {
@@ -274,11 +271,9 @@
       "ecosystem": "Ekosistem",
       "references": "Referanslar",
       "videos": "Ürün demoları",
-      "solutions": "Çözümler",
-      "contact": "İletişim"
+      "solutions": "Çözümler"
     },
     "legal": {
-      "title": "Yasal",
       "privacy": "Gizlilik Politikası",
       "terms": "Kullanım Şartları",
       "cookies": "Çerez Politikası"

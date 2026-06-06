@@ -1,6 +1,10 @@
 {
   "common": {
-    "close": "閉じる"
+    "close": "閉じる",
+    "a11y": {
+      "skipToContent": "メインコンテンツへスキップ",
+      "breadcrumb": "パンくずリスト"
+    }
   },
   "meta": {
     "title": "Pigomass | 観光ERP・旅行業向けソフトウェア",
@@ -17,10 +21,10 @@
     "references": "導入実績",
     "faq": "よくある質問",
     "videos": "デモ",
-    "language": "言語",
     "a11y": {
       "openMenu": "メインメニューを開く",
-      "closeMenu": "メニューを閉じる"
+      "closeMenu": "メニューを閉じる",
+      "mobileMenu": "モバイルナビゲーションメニュー"
     }
   },
   "language": {
@@ -41,12 +45,10 @@
     }
   },
   "hero": {
-    "badge": "観光業のデジタル変革",
-    "title": "クラウドベースの",
-    "titleHighlight": "観光・旅行",
-    "titleEnd": "ソリューション",
-    "description": "ツアーオペレーター、旅行代理店、DMC企業向けのクラウド型観光ERPソフトウェア。",
-    "getStarted": "今すぐ始める",
+    "title": "観光ERPソフトウェア",
+    "titleHighlight": "ツアーオペレーター・旅行代理店向け",
+    "titleEnd": "",
+    "description": "ツアーオペレーター、旅行代理店、DMC企業向けのクラウド型観光ERP。予約、オペレーション、財務を一つのプラットフォームで統合。",
     "watchVideo": "紹介動画を見る",
     "videoSubtitle": "Pigomassのテクノロジーとプラットフォームの機能をご覧ください。"
   },
@@ -144,9 +146,7 @@
         "title": "BI・レポーティング",
         "description": "詳細なレポートとビジネスインテリジェンス分析でデータ駆動の意思決定を行います。"
       }
-    },
-    "allModules": "すべてのモジュール",
-    "moduleList": ["CRM", "人事", "プロジェクト管理", "アンケート", "見積", "契約", "予約", "オペレーション", "請求書", "会計", "回収", "請求書照合", "レポート", "B2B", "B2C"]
+    }
   },
   "solutions": {
     "title": "ソリューション",
@@ -212,6 +212,7 @@
         "RATE_LIMITED": "リクエストが多すぎます。しばらく待ってから再度お試しください。",
         "TURNSTILE_REQUIRED": "セキュリティ確認を完了してください。",
         "TURNSTILE_FAILED": "セキュリティ確認に失敗しました。もう一度お試しください。",
+        "TURNSTILE_MISCONFIGURED": "お問い合わせフォームは一時的に利用できません。sales@pigomass.com までご連絡ください。",
         "SEND_FAILED": "送信に失敗しました。再試行するか sales@pigomass.com までご連絡ください。"
       }
     },
@@ -262,10 +263,6 @@
       "travelAgency": "旅行代理店向けソフト"
     },
     "company": {
-      "title": "会社",
-      "about": "会社概要",
-      "careers": "採用情報",
-      "blog": "ブログ",
       "contact": "お問い合わせ"
     },
     "resources": {
@@ -274,11 +271,9 @@
       "ecosystem": "エコシステム",
       "references": "参考事例",
       "videos": "製品デモ",
-      "solutions": "ソリューション",
-      "contact": "お問い合わせ"
+      "solutions": "ソリューション"
     },
     "legal": {
-      "title": "法的情報",
       "privacy": "プライバシーポリシー",
       "terms": "利用規約",
       "cookies": "Cookieポリシー"

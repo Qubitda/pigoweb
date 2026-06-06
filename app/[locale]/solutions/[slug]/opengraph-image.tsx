@@ -2,7 +2,6 @@ import { getTranslations } from "next-intl/server"
 import { SEO_PAGE_KEYS, isSeoPageSlug } from "@/lib/seo-pages"
 import { renderOgImage, ogImageContentType, ogImageSize } from "@/lib/og-image"
 
-export const runtime = "edge"
 export const size = ogImageSize
 export const contentType = ogImageContentType
 
