@@ -1,0 +1,187 @@
+{
+  "faq": {
+    "badge": "FAQ",
+    "title": "Häufig gestellte Fragen",
+    "description": "Antworten auf häufige Fragen zur Pigomass-Tourismus-ERP-Software.",
+    "items": [
+      {
+        "question": "Was ist Pigomass?",
+        "answer": "Pigomass ist eine cloudbasierte Tourismus-ERP-Software für Reiseveranstalter, Reisebüros und DMC-Unternehmen. Sie vereint Reservierungen, Operative Abläufe, Lieferantenmanagement, Finanzen und Reporting in einer Plattform."
+      },
+      {
+        "question": "Welche Unternehmen nutzen Pigomass?",
+        "answer": "Führende Tourismusmarken wie Dorak Holding, H.I.S Global, Karavan Travel, Marengo, Touch DMC und Bacchus Events setzen auf das Pigomass-Ökosystem."
+      },
+      {
+        "question": "Ist Pigomass cloudbasiert?",
+        "answer": "Ja. Pigomass ist vollständig cloudbasiert — keine Installation erforderlich, Zugriff über jeden Browser, Teams greifen im Büro, im Außendienst oder remote auf dieselben Daten zu."
+      },
+      {
+        "question": "Was sind Smart Guide und Flight Back Office?",
+        "answer": "Smart Guide ist eine mobile App für Reiseleiter und Operativteams. Flight Back Office ist ein spezialisiertes Modul für Flugticketing und BSP-Finanzprozesse. Beide arbeiten mit derselben Datenbank wie Pigomass ERP."
+      },
+      {
+        "question": "Eignet es sich für Inbound- und Outbound-Reiseveranstalter?",
+        "answer": "Ja. Pigomass unterstützt Inbound, Outbound, MICE, Bildungsreisen, Sportreisen und Medizintourismus in einem breiten Spektrum operativer Abläufe."
+      },
+      {
+        "question": "Wie fordere ich eine Demo oder Preisinformation an?",
+        "answer": "Füllen Sie das Kontaktformular auf unserer Website aus oder schreiben Sie an sales@pigomass.com. Unser Team antwortet in der Regel innerhalb weniger Stunden."
+      }
+    ]
+  },
+  "seoPages": {
+    "tourismErp": {
+      "meta": {
+        "title": "Tourismus-ERP-Software | Pigomass — Cloud Travel ERP",
+        "description": "Cloud-Tourismus-ERP für Reiseveranstalter und Reisebüros. Reservierungen, Operative Abläufe, Buchhaltung und Reporting in einer Plattform. Vertrauen von Dorak Holding und Marengo.",
+        "keywords": "tourismus erp, reise erp software, cloud erp tourismus, reiseveranstalter erp, reisebüro erp, tourismus management software"
+      },
+      "breadcrumbHome": "Startseite",
+      "breadcrumbSolutions": "Lösungen",
+      "breadcrumb": "Tourismus ERP",
+      "eyebrow": "Tourismus-ERP-Software",
+      "h1": "Cloudbasierte ERP-Software für die Tourismusbranche",
+      "intro": "Pigomass hilft Reiseveranstaltern und Reisebüros, Reservierungen, Planung, Operative Abläufe und Buchhaltung in einer Cloud-Plattform zu steuern — eine zentrale Datenquelle statt verstreuter Tabellen und isolierter Tools.",
+      "sections": [
+        {
+          "title": "Was ist Tourismus ERP?",
+          "body": "Tourismus ERP ist Unternehmenssoftware, die CRM, Angebote, Reservierungen, Lieferanten, Reiseoperationen, Kostenkontrolle und Finanzreporting für Reiseunternehmen integriert. Pigomass liefert diese Prozesse mit branchenspezifischen Modulen."
+        },
+        {
+          "title": "Warum Pigomass Tourismus ERP?",
+          "body": "Pigomass ist keine generische Buchhaltungssoftware — sie ist für Inbound-/Outbound-Reisen, Gruppenreservierungen, Lieferantenabstimmung und Außendiensteinsätze konzipiert. Smart Guide und Flight Back Office vervollständigen das End-to-End-Ökosystem."
+        },
+        {
+          "title": "Für wen ist es geeignet?",
+          "body": "Reiseveranstalter, Reisebüros, DMC-Unternehmen, MICE-Organisatoren und Flugticketagenturen steigern mit Pigomass ihre operative Effizienz. Marken wie Dorak Holding, H.I.S Global und Karavan Travel nutzen die Plattform aktiv."
+        }
+      ],
+      "cta": {
+        "title": "Tourismus-ERP-Demo anfordern",
+        "description": "Unser Team bereitet eine maßgeschneiderte Demo und Preispräsentation für Ihr Unternehmen vor.",
+        "button": "Kontakt aufnehmen"
+      },
+      "relatedTitle": "Verwandte Lösungen",
+      "related": [
+        { "label": "Software für Reiseveranstalter", "slug": "tour-operator-software" },
+        { "label": "DMC-Software", "slug": "dmc-software" },
+        { "label": "Software für Reisebüros", "slug": "travel-agency-software" }
+      ]
+    },
+    "tourOperator": {
+      "meta": {
+        "title": "Software für Reiseveranstalter | Pigomass — Reservierung & Operative Abläufe",
+        "description": "Reservierungs-, Reiseplanungs-, Kostenkontroll- und Operations-Software für Reiseveranstalter. Inbound, Outbound, Gruppen- und Serienreisen mit Pigomass.",
+        "keywords": "reiseveranstalter software, reiseoperations software, reservierungssoftware, reiseplanung, inbound reise software, outbound reise software"
+      },
+      "breadcrumbHome": "Startseite",
+      "breadcrumbSolutions": "Lösungen",
+      "breadcrumb": "Software für Reiseveranstalter",
+      "eyebrow": "Reiseveranstalter",
+      "h1": "Reservierungs- und Operations-Software für Reiseveranstalter",
+      "intro": "Verwalten Sie Individualreisen, Pauschalreisen sowie Gruppen- und Serienoperationen von einer Plattform aus. Vom Angebot über die Reservierung bis zu Operative Abläufen und Rechnungsstellung — alle Prozesse integriert in Pigomass.",
+      "sections": [
+        {
+          "title": "Reiseoperationen von einem Bildschirm aus steuern",
+          "body": "Reservierungen, Passagierlisten, Hotel- und Transferzuweisungen, Reiseleiterplanung und Kostenkalkulationen — alles im Pigomass-Reiseoperationsmodul, nicht in verstreuten Tabellen."
+        },
+        {
+          "title": "Inbound- und Outbound-Unterstützung",
+          "body": "Von eingehenden Touristenoperationen bis zu Outbound-Abreisen, von B2B-Agenturverkäufen bis zu B2C-Direktverkäufen — alle Kanäle mit Mehrwährungspreisen und Lieferantenabstimmung unterstützt."
+        },
+        {
+          "title": "Integration mit Außendienstteams",
+          "body": "Mit der Smart Guide Mobile App erfassen Reiseleiter Ausgaben, laden Dokumente hoch und synchronisieren Operationsdetails sofort mit der Zentrale. Keine doppelten Daten, keine Verzögerungen."
+        }
+      ],
+      "cta": {
+        "title": "Digitalisieren Sie Ihre Reiseoperationen",
+        "description": "Senken Sie operative Kosten und beschleunigen Sie das Reporting mit Pigomass.",
+        "button": "Demo anfordern"
+      },
+      "relatedTitle": "Verwandte Lösungen",
+      "related": [
+        { "label": "Tourismus-ERP-Software", "slug": "tourism-erp" },
+        { "label": "DMC-Software", "slug": "dmc-software" },
+        { "label": "Software für Reisebüros", "slug": "travel-agency-software" }
+      ]
+    },
+    "dmcSoftware": {
+      "meta": {
+        "title": "DMC-Software | Pigomass — Destination Management ERP",
+        "description": "Lieferantenmanagement, Operationsplanung und Finanzcontrolling für DMC-Unternehmen. Skalieren Sie Ihre Destinationsoperationen mit Pigomass.",
+        "keywords": "dmc software, destination management software, dmc erp, lieferantenmanagement tourismus, incoming operations software"
+      },
+      "breadcrumbHome": "Startseite",
+      "breadcrumbSolutions": "Lösungen",
+      "breadcrumb": "DMC-Software",
+      "eyebrow": "DMC-Unternehmen",
+      "h1": "ERP-Software für DMC und Destination Management",
+      "intro": "Incoming-Operationen, Lieferantennetzwerk-Management, Gruppenkoordination und Finanzabstimmung — alle Module, die DMC-Unternehmen benötigen, in Pigomass.",
+      "sections": [
+        {
+          "title": "Lieferanten- und Operationsmanagement",
+          "body": "Hotels, Transferunternehmen, Reiseleiter und Aktivitätsanbieter in einer Lieferantendatenbank verwaltet. Operationszuweisungen und Kostenverteilungen werden automatisch berechnet."
+        },
+        {
+          "title": "Gruppen- und Serienoperationen",
+          "body": "Hochvolumige Gruppenoperationen erfordern Serienreiseplanung, Kapazitätsmanagement und operative Echtzeittransparenz. Pigomass ist für diesen Maßstab ausgelegt."
+        },
+        {
+          "title": "Finanzielle Transparenz",
+          "body": "Lieferantenabstimmung, Forderungsverfolgung und Margenanalyse in Echtzeitberichten. Führende DMC-Marken wie Touch DMC setzen auf Pigomass."
+        }
+      ],
+      "cta": {
+        "title": "Stärken Sie Ihre DMC-Operationen",
+        "description": "Das Pigomass-Team bereitet eine auf Ihre Destinationsoperationen zugeschnittene Demo vor.",
+        "button": "Kontakt aufnehmen"
+      },
+      "relatedTitle": "Verwandte Lösungen",
+      "related": [
+        { "label": "Tourismus-ERP-Software", "slug": "tourism-erp" },
+        { "label": "Software für Reiseveranstalter", "slug": "tour-operator-software" },
+        { "label": "Software für Reisebüros", "slug": "travel-agency-software" }
+      ]
+    },
+    "travelAgency": {
+      "meta": {
+        "title": "Software für Reisebüros | Pigomass — Reservierungs-ERP",
+        "description": "CRM-, Angebots-, Reservierungs- und Finanzmanagement-Software für Reisebüros. Pigomass Tourismus ERP für B2B- und B2C-Vertriebskanäle.",
+        "keywords": "reisebüro software, agentur reservierungssystem, reise crm, reiseverkauf software, reisebüro erp"
+      },
+      "breadcrumbHome": "Startseite",
+      "breadcrumbSolutions": "Lösungen",
+      "breadcrumb": "Software für Reisebüros",
+      "eyebrow": "Reisebüros",
+      "h1": "CRM- und Reservierungssoftware für Reisebüros",
+      "intro": "Kundenbeziehungen, Angebotserstellung, Reservierungsverfolgung und Finanzcontrolling — digitalisieren Sie jeden Prozess in Ihrem Reisebüro mit Pigomass.",
+      "sections": [
+        {
+          "title": "CRM und Angebotsmanagement",
+          "body": "Kundenhistorie, Angebotsvorlagen und Genehmigungsworkflows in einem CRM-Modul. Ihr Vertriebsteam erstellt Angebote schneller und verfolgt Conversion-Raten."
+        },
+        {
+          "title": "Reservierungen und Flugintegration",
+          "body": "Neben Reisereservierungen verwaltet das Flight Back Office Modul Flugticketing und BSP-Finanzprozesse auf derselben Plattform."
+        },
+        {
+          "title": "Reporting und Business Intelligence",
+          "body": "Vertriebsleistung, Margenanalyse und operative KPIs in Echtzeit-Dashboards. Treffen Sie datenbasierte Entscheidungen."
+        }
+      ],
+      "cta": {
+        "title": "Wachsen Sie mit Pigomass",
+        "description": "Kontaktieren Sie uns für eine kostenlose Demo und Bedarfsanalyse.",
+        "button": "Jetzt starten"
+      },
+      "relatedTitle": "Verwandte Lösungen",
+      "related": [
+        { "label": "Tourismus-ERP-Software", "slug": "tourism-erp" },
+        { "label": "Software für Reiseveranstalter", "slug": "tour-operator-software" },
+        { "label": "DMC-Software", "slug": "dmc-software" }
+      ]
+    }
+  }
+}

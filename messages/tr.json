@@ -1,0 +1,309 @@
+{
+  "common": {
+    "close": "Kapat"
+  },
+  "meta": {
+    "title": "Pigomass | Turizm ERP ve Seyahat Yazılımı",
+    "description": "Tur operatörleri ve seyahat acenteleri için bulut tabanlı turizm ERP yazılımı. Rezervasyon, tur operasyonları, havayolu biletleme ve muhasebe tek platformda.",
+    "keywords": "turizm erp, seyahat yazılımı, tur operatörü yazılımı, seyahat acentesi yazılımı, rezervasyon sistemi, tur planlama, dmc yazılımı, bulut erp, tur operasyon yönetimi",
+    "logoAlt": "Pigomass — Turizm ERP ve Seyahat Yazılımı"
+  },
+  "header": {
+    "features": "Özellikler",
+    "solutions": "Çözümler",
+    "contact": "İletişim",
+    "login": "Giriş Yap",
+    "ecosystem": "Ekosistem",
+    "references": "Referanslar",
+    "faq": "SSS",
+    "videos": "Demolar",
+    "language": "Dil",
+    "a11y": {
+      "openMenu": "Ana menüyü aç",
+      "closeMenu": "Menüyü kapat"
+    }
+  },
+  "language": {
+    "label": "Dil",
+    "select": "Dil seçin",
+    "current": "Seçili dil: {language}",
+    "switchTo": "{language} diline geç"
+  },
+  "promo": {
+    "offer": {
+      "badge": "Giriş teklifi",
+      "from": "",
+      "amount": "$50",
+      "period": "kullanıcı / ay",
+      "headline": "Bulut Tabanlı\nTurizm ve Seyahat\nÇözümleri",
+      "cta": "Demo talep edin",
+      "disclaimer": "Başlangıç fiyatı."
+    }
+  },
+  "hero": {
+    "badge": "Turizm Sektörünün Dijital Dönüşümü",
+    "title": "Bulut Tabanlı",
+    "titleHighlight": "Turizm ve Seyahat",
+    "titleEnd": "Çözümleri",
+    "description": "Tur operatörleri, seyahat acenteleri ve DMC'ler için bulut tabanlı turizm ERP yazılımı.",
+    "getStarted": "Demo al — $50/kullanıcıdan",
+    "watchVideo": "Tanıtım Videosunu İzle",
+    "videoSubtitle": "Pigomass teknolojisini ve platform yeteneklerini keşfedin."
+  },
+  "ecosystem": {
+    "badge": "Ekosistemimiz",
+    "title": "Üç Ürün.",
+    "titleHighlight": "Tek Bağlantılı Seyahat Teknolojisi Platformu.",
+    "description": "Merkez ofisten saha operasyonlarına ve havayolu bilet yönetimine kadar tüm çözümlerimiz tek bir veritabanı üzerinde birlikte çalışır.",
+    "products": {
+      "pigomass": {
+        "name": "Pigomass",
+        "tagline": "Turizm ERP ve Operasyon Platformu",
+        "role": "Seyahat işletmenizin merkezi beyni.",
+        "description": "CRM, teklif, rezervasyon, tedarikçi, operasyon, finans ve raporlamayı tek bir bulut platformundan yönetin.",
+        "modulesTitle": "Temel Modüller",
+        "modules": ["CRM", "Teklif Yönetimi", "Rezervasyon Yönetimi", "Tedarikçi Yönetimi", "Tur Operasyonları", "Maliyet Takibi", "Finansal İzleme", "İş Zekası ve Raporlama"],
+        "bestFor": "Kimler için:",
+        "audience": "Seyahat Acenteleri • DMC'ler • Tur Operatörleri",
+        "cta": "Daha Fazla Bilgi"
+      },
+      "smartGuide": {
+        "name": "Smart Guide",
+        "tagline": "Saha Operasyonları için Mobil Uygulama",
+        "role": "Rehberlerinizi ve saha ekiplerinizi doğrudan merkeze bağlayın.",
+        "description": "Masrafları kaydedin, belgeleri yükleyin, nakit hareketlerini izleyin ve operasyonel verileri anında senkronize edin.",
+        "modulesTitle": "Temel Özellikler",
+        "modules": ["Mobil Masraf Girişi", "Nakit Takibi", "Operasyon Detayları", "Belge Yükleme", "Anlık İletişim", "Gerçek Zamanlı Senkronizasyon"],
+        "bestFor": "Kimler için:",
+        "audience": "Tur Rehberleri • Tur Liderleri • Operasyon Ekipleri",
+        "cta": "Smart Guide'ı Keşfet"
+      },
+      "flightBackOffice": {
+        "name": "Flight Back Office",
+        "tagline": "Havayolu Bileti ve Finansal Yönetim Platformu",
+        "role": "Havayolu bilet operasyonları ve BSP finansal süreçleri için özel çözüm.",
+        "description": "Bilet satışlarını takip edin, tedarikçileri mutabık hale getirin, tahsilatları yönetin ve raporlamayı otomatikleştirin.",
+        "modulesTitle": "Temel Modüller",
+        "modules": ["Bilet Takibi", "Uçuş Satış Operasyonları", "Tahsilat Yönetimi", "Tedarikçi Mutabakatı", "Finansal İzleme", "Raporlama", "Web Servis Entegrasyonu"],
+        "bestFor": "Kimler için:",
+        "audience": "Bilet Acenteleri • Konsolidatörler • Kurumsal Seyahat",
+        "cta": "Flight Back Office'i Keşfet"
+      }
+    },
+    "diagram": {
+      "title": "Birlikte Nasıl Çalışırlar",
+      "smartGuide": "Smart Guide",
+      "smartGuideSubtitle": "Saha Operasyonları",
+      "flightBackOffice": "Flight Back Office",
+      "flightSubtitle": "Havayolu Biletleme",
+      "pigomass": "Pigomass",
+      "pigomassSubtitle": "Çekirdek ERP",
+      "database": "Tek Veritabanı",
+      "financial": "Tek Finansal Akış",
+      "platform": "Tek Operasyonel Platform"
+    },
+    "why": {
+      "title": "Neden Ayrı Sistemler?",
+      "problem": "Birçok seyahat şirketi operasyon, saha ekipleri ve havayolu biletleme için farklı yazılımlar kullanıyor. Bu durum veri tekrarı, manuel raporlama ve gereksiz operasyonel maliyetlere yol açıyor.",
+      "solution": "Pigomass Ekosistemi, her departmanı tek bir bulut platformu üzerinden bağlayarak bu siloları ortadan kaldırır.",
+      "benefits": ["Tek Veritabanı", "Tek Giriş", "Tek Finansal Yapı", "Tek Doğruluk Kaynağı"]
+    }
+  },
+  "references": {
+    "badge": "Referanslarımız",
+    "title": "Dünyanın Önde Gelen Turizm ve Seyahat Markaları Pigomass'ı Tercih Ediyor",
+    "description": "Dorak Holding, H.I.S Global, Karavan, Marengo, Touch DMC ve Bacchus Events gibi sektörün lider kuruluşları operasyonlarını Pigomass ile yönetiyor.",
+    "logoAlt": "{name} — Pigomass müşterisi"
+  },
+  "features": {
+    "title": "Güçlü Modüller",
+    "subtitle": "İhtiyacınız olan her şey tek çatı altında",
+    "description": "Pigomass, turizm sektörünün tüm ihtiyaçlarını karşılayan kapsamlı modül yapısı ile iş süreçlerinizi optimize eder.",
+    "modules": {
+      "reservation": {
+        "title": "Rezervasyon Yönetimi",
+        "description": "Bireysel ve grup rezervasyonlarını, seri turları ve özel turları tek platformdan yönetin."
+      },
+      "operations": {
+        "title": "Tur Operasyonları",
+        "description": "Incoming ve outgoing operasyonlarınızı, rehber atamalarını ve saha işlemlerini koordine edin."
+      },
+      "crm": {
+        "title": "Müşteri İlişkileri (CRM)",
+        "description": "Müşteri verilerinizi merkezi olarak yönetin, satış fırsatlarını takip edin."
+      },
+      "quotation": {
+        "title": "Teklif & Sözleşme",
+        "description": "Profesyonel teklifler oluşturun, sözleşme süreçlerini dijital ortamda yönetin."
+      },
+      "finance": {
+        "title": "Finans & Muhasebe",
+        "description": "Faturalama, tahsilat, ödeme takibi ve muhasebe işlemlerini entegre şekilde yürütün."
+      },
+      "reporting": {
+        "title": "BI & Raporlama",
+        "description": "Detaylı raporlar ve iş zekası analizleri ile veri odaklı kararlar alın."
+      }
+    },
+    "allModules": "Tüm Modüller",
+    "moduleList": ["CRM", "İnsan Kaynakları", "Proje Yönetimi", "Anket", "Teklif", "Sözleşme", "Rezervasyon", "Operasyon", "Fatura", "Muhasebe", "Tahsilat", "Fatura Eşleştirme", "Raporlama", "B2B", "B2C"]
+  },
+  "solutions": {
+    "title": "Çözümlerimiz",
+    "subtitle": "Her tur operasyonu için özelleştirilmiş çözümler",
+    "description": "Faaliyet alanınıza özel modüller ve iş akışları ile maksimum verimlilik.",
+    "highlights": [
+      "Özel ve Paket Turlar",
+      "Bireysel ve Grup Turları",
+      "Düzenli ve Seri Turlar",
+      "B2B ve B2C Operasyonları"
+    ],
+    "items": {
+      "inbound": {
+        "title": "Inbound / Outbound Tur Operatörleri",
+        "description": "Gelen ve giden tur operasyonları için özelleştirilmiş rezervasyon ve planlama araçları."
+      },
+      "dmc": {
+        "title": "DMC Şirketleri",
+        "description": "Destinasyon yönetimi için kapsamlı operasyon ve tedarikçi yönetimi."
+      },
+      "mice": {
+        "title": "MICE & Etkinlik",
+        "description": "Kongre, toplantı ve kurumsal etkinlik organizasyonları için özel çözümler."
+      },
+      "education": {
+        "title": "Eğitim Turları",
+        "description": "Okul ve üniversite grupları için özel tur planlama ve yönetim araçları."
+      },
+      "sports": {
+        "title": "Spor Turları",
+        "description": "Spor etkinlikleri ve takım seyahatleri için özelleştirilmiş modül."
+      },
+      "health": {
+        "title": "Sağlık Turizmi",
+        "description": "Medikal turizm operasyonları için entegre sağlık hizmeti yönetimi."
+      }
+    },
+    "learnMore": "Daha Fazla Bilgi"
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Sorularınız mı var? Bize ulaşın",
+    "description": "Uzman ekibimiz size yardımcı olmak için hazır. Demo talep edin veya sorularınızı iletin.",
+    "form": {
+      "name": "Adınız",
+      "namePlaceholder": "Adınızı girin",
+      "email": "E-posta",
+      "emailPlaceholder": "ornek@sirket.com",
+      "company": "Şirket Adı",
+      "companyPlaceholder": "Şirketinizin adı",
+      "message": "Mesajınız",
+      "messagePlaceholder": "Size nasıl yardımcı olabiliriz?",
+      "submit": "Mesaj Gönder",
+      "sending": "Gönderiliyor...",
+      "success": "Mesajınız başarıyla gönderildi. En kısa sürede size dönüş yapacağız.",
+      "privacyNotice": "Verileriniz yalnızca talebinize yanıt vermek için kullanılır. <link>Gizlilik Politikamızı</link> inceleyin.",
+      "errors": {
+        "MISSING_FIELDS": "Lütfen zorunlu alanları doldurun.",
+        "INVALID_EMAIL": "Geçerli bir e-posta adresi girin.",
+        "FIELD_TOO_LONG": "Mesajınız çok uzun. Lütfen kısaltın.",
+        "EMAIL_NOT_CONFIGURED": "E-posta servisi henüz yapılandırılmamış. Lütfen sales@pigomass.com adresine yazın.",
+        "SMTP_AUTH_FAILED": "E-posta sunucusu kimlik doğrulamayı reddetti. Microsoft 365 yöneticinizden sales@pigomass.com için SMTP AUTH açılmasını isteyin veya RESEND_API_KEY kullanın.",
+        "RATE_LIMITED": "Çok fazla istek gönderdiniz. Lütfen bir süre bekleyip tekrar deneyin.",
+        "TURNSTILE_REQUIRED": "Lütfen güvenlik doğrulamasını tamamlayın.",
+        "TURNSTILE_FAILED": "Güvenlik doğrulaması başarısız. Lütfen tekrar deneyin.",
+        "SEND_FAILED": "Mesaj gönderilemedi. Lütfen tekrar deneyin veya sales@pigomass.com adresine yazın."
+      }
+    },
+    "info": {
+      "email": {
+        "title": "E-posta",
+        "value": "sales@pigomass.com"
+      },
+      "phone": {
+        "title": "Telefon",
+        "value": "+90 532 615 20 66"
+      }
+    },
+    "responseTime": "Genellikle birkaç saat içinde yanıtlıyoruz."
+  },
+  "cookies": {
+    "banner": {
+      "title": "Çerez kullanıyoruz",
+      "description": "Zorunlu çerezler sitenin çalışması için gereklidir. İzninizle anonim analitik çerezler de kullanılabilir.",
+      "acceptAll": "Tümünü kabul et",
+      "essentialOnly": "Yalnızca zorunlu",
+      "learnMore": "Çerez Politikası"
+    }
+  },
+  "announcement": {
+    "flightBackOffice": {
+      "badge": "Yeni ürün",
+      "title": "Flight Back Office",
+      "subtitle": "Havayolu biletleme ve BSP finansal süreçleri — Pigomass ekosisteminde.",
+      "cta": "İncele",
+      "dismiss": "Sonra",
+      "dismissAria": "Duyuruyu kapat"
+    }
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "description": "Aradığınız sayfa mevcut değil veya taşınmış olabilir.",
+    "backHome": "Ana sayfaya dön"
+  },
+  "footer": {
+    "description": "Turizm ve seyahat sektörü için bulut tabanlı ERP çözümü.",
+    "product": {
+      "title": "Ürün",
+      "features": "Özellikler",
+      "tourismErp": "Turizm ERP",
+      "tourOperator": "Tur Operatörü Yazılımı",
+      "dmcSoftware": "DMC Yazılımı",
+      "travelAgency": "Seyahat Acentesi Yazılımı"
+    },
+    "company": {
+      "title": "Şirket",
+      "about": "Hakkımızda",
+      "careers": "Kariyer",
+      "blog": "Blog",
+      "contact": "İletişim"
+    },
+    "resources": {
+      "title": "Kaynaklar",
+      "faq": "SSS",
+      "ecosystem": "Ekosistem",
+      "references": "Referanslar",
+      "videos": "Ürün demoları",
+      "solutions": "Çözümler",
+      "contact": "İletişim"
+    },
+    "legal": {
+      "title": "Yasal",
+      "privacy": "Gizlilik Politikası",
+      "terms": "Kullanım Şartları",
+      "cookies": "Çerez Politikası"
+    },
+    "copyright": "Tüm hakları saklıdır.",
+    "tagline": "Seyahat sektörü için özenle tasarlandı.",
+    "social": {
+      "linkedin": "LinkedIn",
+      "instagram": "Instagram",
+      "youtube": "YouTube"
+    }
+  },
+  "videos": {
+    "badge": "Ürün demoları",
+    "title": "Pigomass'ı iş başında görün",
+    "description": "Ürün ekibimizden modül tanıtım videolarını izleyin.",
+    "watchOnYoutube": "Videoyu oynat",
+    "channelCta": "Tüm videoları YouTube'da görün",
+    "items": {
+      "reservationOps": "Rezervasyon ve Operasyon",
+      "smartGuide": "Tur Rehberi Uygulaması (Smart Guide)",
+      "quotation": "Tur Teklifleri",
+      "contract": "Politika ve Sözleşme Yönetimi",
+      "guideAdvance": "Rehber Avans ve Hesap Kapatma",
+      "fpb": "Finansal Planlama ve Bütçeleme"
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "faq": {
+    "badge": "SSS",
+    "title": "Sık Sorulan Sorular",
+    "description": "Pigomass turizm ERP yazılımı hakkında merak edilenler.",
+    "items": [
+      {
+        "question": "Pigomass nedir?",
+        "answer": "Pigomass, tur operatörleri, seyahat acenteleri ve DMC şirketleri için geliştirilmiş bulut tabanlı turizm ERP yazılımıdır. Rezervasyon, operasyon, tedarikçi yönetimi, finans ve raporlamayı tek platformda birleştirir."
+      },
+      {
+        "question": "Hangi şirketler Pigomass kullanıyor?",
+        "answer": "Dorak Holding, H.I.S Global, Karavan Travel, Marengo, Touch DMC ve Bacchus Events gibi önde gelen turizm markaları Pigomass ekosistemini tercih ediyor."
+      },
+      {
+        "question": "Pigomass bulut tabanlı mı?",
+        "answer": "Evet. Pigomass tamamen bulut tabanlıdır; kurulum gerektirmez, tarayıcıdan erişilir ve ekipleriniz ofis, saha veya uzaktan çalışırken aynı veriye erişir."
+      },
+      {
+        "question": "Smart Guide ve Flight Back Office nedir?",
+        "answer": "Smart Guide saha rehberleri için mobil operasyon uygulamasıdır. Flight Back Office ise havayolu biletleme ve BSP finansal süreçleri için özel modüldür. Her ikisi de Pigomass ERP ile aynı veritabanında çalışır."
+      },
+      {
+        "question": "Inbound ve outbound tur operatörleri için uygun mu?",
+        "answer": "Evet. Pigomass inbound, outbound, MICE, eğitim turları, spor turları ve medikal turizm dahil geniş bir operasyon yelpazesini destekler."
+      },
+      {
+        "question": "Demo veya fiyat teklifi nasıl alınır?",
+        "answer": "Web sitemizdeki iletişim formunu doldurarak veya sales@pigomass.com adresine yazarak demo talep edebilirsiniz. Ekibimiz genellikle birkaç saat içinde dönüş yapar."
+      }
+    ]
+  },
+  "seoPages": {
+    "tourismErp": {
+      "meta": {
+        "title": "Turizm ERP Yazılımı | Pigomass — Bulut Tabanlı Seyahat ERP",
+        "description": "Tur operatörleri ve seyahat acenteleri için turizm ERP yazılımı. Rezervasyon, operasyon, muhasebe ve raporlama tek platformda. Dorak Holding ve Marengo tercih ediyor.",
+        "keywords": "turizm erp, turizm erp yazılımı, seyahat erp, bulut erp turizm, tur operatörü erp, seyahat acentesi erp"
+      },
+      "breadcrumbHome": "Ana Sayfa",
+      "breadcrumbSolutions": "Çözümler",
+      "breadcrumb": "Turizm ERP",
+      "eyebrow": "Turizm ERP Yazılımı",
+      "h1": "Turizm Sektörü İçin Bulut Tabanlı ERP Yazılımı",
+      "intro": "Pigomass, tur operatörleri ve seyahat acentelerinin rezervasyon, planlama, operasyon ve muhasebe süreçlerini tek bir bulut platformunda yönetmesini sağlar. Dağınık Excel tabloları ve birbirinden kopuk yazılımlar yerine tek doğruluk kaynağı.",
+      "sections": [
+        {
+          "title": "Turizm ERP Nedir?",
+          "body": "Turizm ERP, seyahat şirketlerinin müşteri ilişkileri, teklif, rezervasyon, tedarikçi, tur operasyonları, maliyet takibi ve finansal raporlamayı entegre eden kurumsal yazılımdır. Pigomass bu süreçleri sektöre özel modüllerle sunar."
+        },
+        {
+          "title": "Neden Pigomass Turizm ERP?",
+          "body": "Pigomass yalnızca genel muhasebe yazılımı değil; inbound/outbound turlar, grup rezervasyonları, tedarikçi mutabakatı ve saha operasyonları için tasarlanmıştır. Smart Guide mobil uygulaması ve Flight Back Office modülü ile uçtan uca ekosistem sunar."
+        },
+        {
+          "title": "Kimler Kullanmalı?",
+          "body": "Tur operatörleri, seyahat acenteleri, DMC şirketleri, MICE organizatörleri ve havayolu bilet acenteleri Pigomass ile operasyonel verimlilik kazanır. Dorak Holding, H.I.S Global ve Karavan Travel gibi markalar platformu aktif kullanmaktadır."
+        }
+      ],
+      "cta": {
+        "title": "Turizm ERP demo talep edin",
+        "description": "Ekibimiz işletmenize özel bir demo ve fiyatlandırma sunumu hazırlasın.",
+        "button": "İletişime Geçin"
+      },
+      "relatedTitle": "İlgili çözümler",
+      "related": [
+        { "label": "Tur Operatörü Yazılımı", "slug": "tour-operator-software" },
+        { "label": "DMC Yazılımı", "slug": "dmc-software" },
+        { "label": "Seyahat Acentesi Yazılımı", "slug": "travel-agency-software" }
+      ]
+    },
+    "tourOperator": {
+      "meta": {
+        "title": "Tur Operatörü Yazılımı | Pigomass — Rezervasyon ve Operasyon",
+        "description": "Tur operatörleri için rezervasyon, tur planlama, maliyet takibi ve operasyon yönetimi yazılımı. Inbound, outbound, grup ve seri turlar için Pigomass.",
+        "keywords": "tur operatörü yazılımı, tur operasyon yazılımı, rezervasyon yazılımı, tur planlama, inbound tur yazılımı, outbound tur yazılımı"
+      },
+      "breadcrumbHome": "Ana Sayfa",
+      "breadcrumbSolutions": "Çözümler",
+      "breadcrumb": "Tur Operatörü Yazılımı",
+      "eyebrow": "Tur Operatörleri",
+      "h1": "Tur Operatörleri İçin Rezervasyon ve Operasyon Yazılımı",
+      "intro": "Özel turlar, paket turlar, grup ve seri operasyonlarını tek platformdan yönetin. Tekliften rezervasyona, operasyondan faturalamaya kadar tüm süreçler Pigomass ile entegre çalışır.",
+      "sections": [
+        {
+          "title": "Tur Operasyonlarını Tek Ekrandan Yönetin",
+          "body": "Rezervasyon, yolcu listesi, otel ve transfer atamaları, rehber planlaması ve maliyet hesaplamalarını ayrı tablolarda değil, Pigomass tur operasyon modülünde yönetin."
+        },
+        {
+          "title": "Inbound ve Outbound Desteği",
+          "body": "Gelen turist operasyonlarından çıkış turlarına, B2B acente satışlarından B2C direkt satışa kadar tüm kanalları destekler. Çok para birimli fiyatlandırma ve tedarikçi mutabakatı dahildir."
+        },
+        {
+          "title": "Saha Ekipleri ile Entegrasyon",
+          "body": "Smart Guide mobil uygulaması ile rehberler masraf girer, belge yükler ve operasyon detaylarını anında merkeze iletir. Veri tekrarı ve gecikme ortadan kalkar."
+        }
+      ],
+      "cta": {
+        "title": "Tur operasyonlarınızı dijitalleştirin",
+        "description": "Pigomass ile operasyonel maliyetlerinizi düşürün, raporlama hızınızı artırın.",
+        "button": "Demo Talep Edin"
+      },
+      "relatedTitle": "İlgili çözümler",
+      "related": [
+        { "label": "Turizm ERP Yazılımı", "slug": "tourism-erp" },
+        { "label": "DMC Yazılımı", "slug": "dmc-software" },
+        { "label": "Seyahat Acentesi Yazılımı", "slug": "travel-agency-software" }
+      ]
+    },
+    "dmcSoftware": {
+      "meta": {
+        "title": "DMC Yazılımı | Pigomass — Destinasyon Yönetimi ERP",
+        "description": "DMC şirketleri için tedarikçi yönetimi, operasyon planlama ve finansal takip yazılımı. Pigomass ile destinasyon operasyonlarınızı ölçeklendirin.",
+        "keywords": "dmc yazılımı, destinasyon yönetimi yazılımı, dmc erp, tedarikçi yönetimi turizm, incoming operasyon yazılımı"
+      },
+      "breadcrumbHome": "Ana Sayfa",
+      "breadcrumbSolutions": "Çözümler",
+      "breadcrumb": "DMC Yazılımı",
+      "eyebrow": "DMC Şirketleri",
+      "h1": "DMC ve Destinasyon Yönetimi İçin ERP Yazılımı",
+      "intro": "Incoming operasyonlar, tedarikçi ağı yönetimi, grup koordinasyonu ve finansal mutabakat — DMC şirketlerinin ihtiyaç duyduğu tüm modüller Pigomass'ta.",
+      "sections": [
+        {
+          "title": "Tedarikçi ve Operasyon Yönetimi",
+          "body": "Oteller, transfer firmaları, rehberler ve aktivite sağlayıcıları tek tedarikçi veritabanında yönetilir. Operasyon atamaları ve maliyet dağılımları otomatik hesaplanır."
+        },
+        {
+          "title": "Grup ve Seri Operasyonlar",
+          "body": "Yüksek hacimli grup operasyonlarında seri tur planlama, kapasite yönetimi ve anlık operasyonel görünürlük kritiktir. Pigomass bu ölçekte çalışacak şekilde tasarlanmıştır."
+        },
+        {
+          "title": "Finansal Şeffaflık",
+          "body": "Tedarikçi mutabakatı, tahsilat takibi ve kar marjı analizi gerçek zamanlı raporlarla sunulur. Touch DMC gibi önde gelen DMC markaları Pigomass'ı tercih ediyor."
+        }
+      ],
+      "cta": {
+        "title": "DMC operasyonlarınızı güçlendirin",
+        "description": "Pigomass ekibi destinasyon operasyonlarınıza özel demo hazırlasın.",
+        "button": "Bize Ulaşın"
+      },
+      "relatedTitle": "İlgili çözümler",
+      "related": [
+        { "label": "Turizm ERP Yazılımı", "slug": "tourism-erp" },
+        { "label": "Tur Operatörü Yazılımı", "slug": "tour-operator-software" },
+        { "label": "Seyahat Acentesi Yazılımı", "slug": "travel-agency-software" }
+      ]
+    },
+    "travelAgency": {
+      "meta": {
+        "title": "Seyahat Acentesi Yazılımı | Pigomass — Rezervasyon ERP",
+        "description": "Seyahat acenteleri için CRM, teklif, rezervasyon ve finans yönetimi yazılımı. B2B ve B2C satış kanalları için Pigomass turizm ERP.",
+        "keywords": "seyahat acentesi yazılımı, acente rezervasyon sistemi, seyahat crm, tur satış yazılımı, seyahat acentesi erp"
+      },
+      "breadcrumbHome": "Ana Sayfa",
+      "breadcrumbSolutions": "Çözümler",
+      "breadcrumb": "Seyahat Acentesi Yazılımı",
+      "eyebrow": "Seyahat Acenteleri",
+      "h1": "Seyahat Acenteleri İçin CRM ve Rezervasyon Yazılımı",
+      "intro": "Müşteri ilişkileri, teklif hazırlama, rezervasyon takibi ve finansal izleme — seyahat acentenizin tüm süreçleri Pigomass ile dijitalleşir.",
+      "sections": [
+        {
+          "title": "CRM ve Teklif Yönetimi",
+          "body": "Müşteri geçmişi, teklif şablonları ve onay süreçleri tek CRM modülünde. Satış ekibiniz hızlı teklif üretir, dönüşüm oranlarını takip eder."
+        },
+        {
+          "title": "Rezervasyon ve Havayolu Entegrasyonu",
+          "body": "Tur rezervasyonlarının yanı sıra Flight Back Office modülü ile havayolu biletleme operasyonları ve BSP finansal süreçleri de aynı platformda yönetilir."
+        },
+        {
+          "title": "Raporlama ve İş Zekası",
+          "body": "Satış performansı, kar marjı analizi ve operasyonel KPI'lar anlık dashboard'larda görüntülenir. Karar alma süreçleriniz veriye dayalı hale gelir."
+        }
+      ],
+      "cta": {
+        "title": "Acentenizi Pigomass ile büyütün",
+        "description": "Ücretsiz demo ve ihtiyaç analizi için bizimle iletişime geçin.",
+        "button": "Hemen Başlayın"
+      },
+      "relatedTitle": "İlgili çözümler",
+      "related": [
+        { "label": "Turizm ERP Yazılımı", "slug": "tourism-erp" },
+        { "label": "Tur Operatörü Yazılımı", "slug": "tour-operator-software" },
+        { "label": "DMC Yazılımı", "slug": "dmc-software" }
+      ]
+    }
+  }
+}

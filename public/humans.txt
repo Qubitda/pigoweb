@@ -1,0 +1,13 @@
+/* TEAM */
+Company: Pigomass
+Site: https://www.pigomass.com
+Contact: sales@pigomass.com
+From: Istanbul, Turkey
+
+/* SITE */
+Standards: HTML5, CSS3, Schema.org, Open Graph, hreflang
+Languages: en, de, es, ar, ja, tr
+Software: Next.js, React, TypeScript
+
+/* THANKS */
+Customers: Dorak Holding, H.I.S Global, Karavan Travel, Marengo, Touch DMC, Bacchus Events

@@ -1,0 +1,309 @@
+{
+  "common": {
+    "close": "Cerrar"
+  },
+  "meta": {
+    "title": "Pigomass | ERP Turístico y Software de Viajes",
+    "description": "Software ERP turístico en la nube para touroperadores y agencias de viajes. Reservas, operaciones turísticas, ticketing aéreo y contabilidad en una sola plataforma.",
+    "keywords": "erp turismo, software viajes, software touroperador, software agencia viajes, sistema reservas, planificación tours, software dmc, erp nube",
+    "logoAlt": "Pigomass — ERP de Turismo y Software de Viajes"
+  },
+  "header": {
+    "features": "Características",
+    "solutions": "Soluciones",
+    "contact": "Contacto",
+    "login": "Iniciar Sesión",
+    "ecosystem": "Ecosistema",
+    "references": "Referencias",
+    "faq": "FAQ",
+    "videos": "Demos",
+    "language": "Idioma",
+    "a11y": {
+      "openMenu": "Abrir menú principal",
+      "closeMenu": "Cerrar menú"
+    }
+  },
+  "language": {
+    "label": "Idioma",
+    "select": "Seleccionar idioma",
+    "current": "Idioma actual: {language}",
+    "switchTo": "Cambiar a {language}"
+  },
+  "promo": {
+    "offer": {
+      "badge": "Oferta de entrada",
+      "from": "desde",
+      "amount": "$50",
+      "period": "por usuario / mes",
+      "headline": "Soluciones en la nube\npara turismo\ny viajes",
+      "cta": "Solicitar demo",
+      "disclaimer": "Precio inicial."
+    }
+  },
+  "hero": {
+    "badge": "Transformación Digital en Turismo",
+    "title": "Soluciones en la nube",
+    "titleHighlight": "para turismo",
+    "titleEnd": "y viajes",
+    "description": "Software ERP turístico en la nube para operadores turísticos, agencias de viajes y empresas DMC.",
+    "getStarted": "Comenzar",
+    "watchVideo": "Ver Video de Presentación",
+    "videoSubtitle": "Descubre la tecnología de Pigomass y las capacidades de la plataforma."
+  },
+  "ecosystem": {
+    "badge": "Nuestro Ecosistema",
+    "title": "Tres Productos.",
+    "titleHighlight": "Una Plataforma Tecnológica de Viajes Conectada.",
+    "description": "Desde la sede central hasta las operaciones de campo y la gestión de billetes aéreos, nuestras soluciones trabajan juntas en una sola base de datos.",
+    "products": {
+      "pigomass": {
+        "name": "Pigomass",
+        "tagline": "ERP Turístico y Plataforma de Operaciones",
+        "role": "El cerebro central de su negocio de viajes.",
+        "description": "Gestione CRM, cotizaciones, reservas, proveedores, operaciones, finanzas y reportes desde una sola plataforma en la nube.",
+        "modulesTitle": "Módulos Clave",
+        "modules": ["CRM", "Gestión de Cotizaciones", "Gestión de Reservas", "Gestión de Proveedores", "Operaciones de Tours", "Seguimiento de Costos", "Monitoreo Financiero", "Inteligencia de Negocios y Reportes"],
+        "bestFor": "Ideal para:",
+        "audience": "Agencias de Viajes • DMCs • Operadores Turísticos",
+        "cta": "Saber Más"
+      },
+      "smartGuide": {
+        "name": "Smart Guide",
+        "tagline": "Compañero Móvil para Operaciones de Campo",
+        "role": "Conecte sus guías y equipos de campo directamente con la sede central.",
+        "description": "Registre gastos, cargue documentos, monitoree movimientos de efectivo y sincronice datos operativos al instante.",
+        "modulesTitle": "Características Clave",
+        "modules": ["Registro Móvil de Gastos", "Seguimiento de Efectivo", "Detalles de Operación", "Carga de Documentos", "Comunicación Instantánea", "Sincronización en Tiempo Real"],
+        "bestFor": "Ideal para:",
+        "audience": "Guías Turísticos • Líderes de Tour • Equipos de Operaciones",
+        "cta": "Explorar Smart Guide"
+      },
+      "flightBackOffice": {
+        "name": "Flight Back Office",
+        "tagline": "Plataforma de Gestión de Billetes Aéreos y Finanzas",
+        "role": "Una solución dedicada para operaciones de billetes aéreos y flujos financieros BSP.",
+        "description": "Rastree ventas de billetes, concilie proveedores, gestione cobros y automatice reportes.",
+        "modulesTitle": "Módulos Principales",
+        "modules": ["Seguimiento de Billetes", "Operaciones de Venta de Vuelos", "Gestión de Cobros", "Conciliación de Proveedores", "Monitoreo Financiero", "Reportes", "Integración de Servicios Web"],
+        "bestFor": "Ideal para:",
+        "audience": "Agencias de Billetes • Consolidadores • Viajes Corporativos",
+        "cta": "Descubrir Flight Back Office"
+      }
+    },
+    "diagram": {
+      "title": "Cómo Trabajan Juntos",
+      "smartGuide": "Smart Guide",
+      "smartGuideSubtitle": "Operaciones de Campo",
+      "flightBackOffice": "Flight Back Office",
+      "flightSubtitle": "Billetes Aéreos",
+      "pigomass": "Pigomass",
+      "pigomassSubtitle": "ERP Central",
+      "database": "Una Base de Datos",
+      "financial": "Un Flujo Financiero",
+      "platform": "Una Plataforma Operativa"
+    },
+    "why": {
+      "title": "¿Por Qué Sistemas Separados?",
+      "problem": "Muchas empresas de viajes usan software diferente para operaciones, equipos de campo y billetes aéreos. Esto crea datos duplicados, reportes manuales y costos operativos innecesarios.",
+      "solution": "El Ecosistema Pigomass elimina estos silos conectando cada departamento a través de una sola plataforma en la nube.",
+      "benefits": ["Una Base de Datos", "Un Inicio de Sesión", "Una Estructura Financiera", "Una Fuente de Verdad"]
+    }
+  },
+  "references": {
+    "badge": "Nuestras Referencias",
+    "title": "Las Principales Marcas de Turismo y Viajes del Mundo Eligen Pigomass",
+    "description": "Líderes del sector como Dorak Holding, H.I.S Global, Karavan, Marengo, Touch DMC y Bacchus Events gestionan sus operaciones con Pigomass.",
+    "logoAlt": "{name} — cliente de Pigomass"
+  },
+  "features": {
+    "title": "Módulos Potentes",
+    "subtitle": "Todo lo que necesitas bajo un mismo techo",
+    "description": "Pigomass optimiza tus procesos comerciales con su estructura modular integral que satisface todas las necesidades de la industria turística.",
+    "modules": {
+      "reservation": {
+        "title": "Gestión de Reservas",
+        "description": "Gestiona reservas individuales y grupales, tours en serie y tours personalizados desde una única plataforma."
+      },
+      "operations": {
+        "title": "Operaciones de Tours",
+        "description": "Coordina tus operaciones entrantes y salientes, asignaciones de guías y operaciones de campo."
+      },
+      "crm": {
+        "title": "Relaciones con Clientes (CRM)",
+        "description": "Gestiona centralmente los datos de tus clientes, rastrea oportunidades de ventas."
+      },
+      "quotation": {
+        "title": "Cotización y Contrato",
+        "description": "Crea cotizaciones profesionales, gestiona procesos de contratos digitalmente."
+      },
+      "finance": {
+        "title": "Finanzas y Contabilidad",
+        "description": "Ejecuta facturación, cobros, seguimiento de pagos y operaciones contables de manera integrada."
+      },
+      "reporting": {
+        "title": "BI y Reportes",
+        "description": "Toma decisiones basadas en datos con informes detallados y análisis de inteligencia empresarial."
+      }
+    },
+    "allModules": "Todos los Módulos",
+    "moduleList": ["CRM", "Recursos Humanos", "Gestión de Proyectos", "Encuestas", "Cotización", "Contrato", "Reservas", "Operaciones", "Factura", "Contabilidad", "Cobros", "Conciliación de Facturas", "Reportes", "B2B", "B2C"]
+  },
+  "solutions": {
+    "title": "Nuestras Soluciones",
+    "subtitle": "Soluciones personalizadas para cada operación turística",
+    "description": "Máxima eficiencia con módulos y flujos de trabajo específicos para tu campo de actividad.",
+    "highlights": [
+      "Tours personalizados y paquetes",
+      "Tours individuales y grupales",
+      "Tours programados y en serie",
+      "Operaciones B2B y B2C"
+    ],
+    "items": {
+      "inbound": {
+        "title": "Touroperadores Inbound / Outbound",
+        "description": "Herramientas de reserva y planificación para operaciones turísticas entrantes y salientes."
+      },
+      "dmc": {
+        "title": "Empresas DMC",
+        "description": "Gestión integral de operaciones y proveedores para la gestión de destinos."
+      },
+      "mice": {
+        "title": "MICE y Eventos",
+        "description": "Soluciones especiales para congresos, reuniones y organizaciones de eventos corporativos."
+      },
+      "education": {
+        "title": "Tours Educativos",
+        "description": "Herramientas especiales de planificación y gestión de tours para grupos escolares y universitarios."
+      },
+      "sports": {
+        "title": "Tours Deportivos",
+        "description": "Módulo personalizado para eventos deportivos y viajes de equipos."
+      },
+      "health": {
+        "title": "Turismo de Salud",
+        "description": "Gestión de atención médica integrada para operaciones de turismo médico."
+      }
+    },
+    "learnMore": "Saber Más"
+  },
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "¿Tienes preguntas? Contáctanos",
+    "description": "Nuestro equipo de expertos está listo para ayudarte. Solicita una demo o envíanos tus preguntas.",
+    "form": {
+      "name": "Tu Nombre",
+      "namePlaceholder": "Ingresa tu nombre",
+      "email": "Correo Electrónico",
+      "emailPlaceholder": "ejemplo@empresa.com",
+      "company": "Nombre de la Empresa",
+      "companyPlaceholder": "Nombre de tu empresa",
+      "message": "Mensaje",
+      "messagePlaceholder": "¿Cómo podemos ayudarte?",
+      "submit": "Enviar Mensaje",
+      "sending": "Enviando...",
+      "success": "Su mensaje se envió correctamente. Nos pondremos en contacto pronto.",
+      "privacyNotice": "Sus datos se usan solo para responder a su solicitud. Consulte nuestra <link>Política de Privacidad</link>.",
+      "errors": {
+        "MISSING_FIELDS": "Complete todos los campos obligatorios.",
+        "INVALID_EMAIL": "Introduzca una dirección de correo válida.",
+        "FIELD_TOO_LONG": "Su mensaje es demasiado largo. Acórtelo, por favor.",
+        "EMAIL_NOT_CONFIGURED": "El servicio de correo aún no está configurado. Escriba a sales@pigomass.com.",
+        "SMTP_AUTH_FAILED": "El servidor de correo rechazó la autenticación. Pida a su administrador de Microsoft 365 que active SMTP AUTH para sales@pigomass.com, o configure RESEND_API_KEY.",
+        "RATE_LIMITED": "Demasiadas solicitudes. Espere un momento e inténtelo de nuevo.",
+        "TURNSTILE_REQUIRED": "Complete la verificación de seguridad.",
+        "TURNSTILE_FAILED": "La verificación de seguridad falló. Inténtelo de nuevo.",
+        "SEND_FAILED": "No se pudo enviar el mensaje. Inténtelo de nuevo o escriba a sales@pigomass.com."
+      }
+    },
+    "info": {
+      "email": {
+        "title": "Correo",
+        "value": "sales@pigomass.com"
+      },
+      "phone": {
+        "title": "Teléfono",
+        "value": "+90 532 615 20 66"
+      }
+    },
+    "responseTime": "Normalmente respondemos en pocas horas."
+  },
+  "cookies": {
+    "banner": {
+      "title": "Usamos cookies",
+      "description": "Las cookies esenciales mantienen el sitio en funcionamiento. Con su permiso también usamos cookies analíticas.",
+      "acceptAll": "Aceptar todas",
+      "essentialOnly": "Solo esenciales",
+      "learnMore": "Política de Cookies"
+    }
+  },
+  "announcement": {
+    "flightBackOffice": {
+      "badge": "Nuevo producto",
+      "title": "Flight Back Office",
+      "subtitle": "Billetes aéreos y finanzas BSP — en el ecosistema Pigomass.",
+      "cta": "Explorar",
+      "dismiss": "Después",
+      "dismissAria": "Cerrar anuncio"
+    }
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "description": "La página que busca no existe o puede haber sido movida.",
+    "backHome": "Volver al inicio"
+  },
+  "footer": {
+    "description": "Solución ERP basada en la nube para la industria de turismo y viajes.",
+    "product": {
+      "title": "Producto",
+      "features": "Características",
+      "tourismErp": "ERP Turístico",
+      "tourOperator": "Software para Touroperadores",
+      "dmcSoftware": "Software DMC",
+      "travelAgency": "Software para Agencias de Viajes"
+    },
+    "company": {
+      "title": "Empresa",
+      "about": "Sobre Nosotros",
+      "careers": "Carreras",
+      "blog": "Blog",
+      "contact": "Contacto"
+    },
+    "resources": {
+      "title": "Recursos",
+      "faq": "FAQ",
+      "ecosystem": "Ecosistema",
+      "references": "Referencias",
+      "videos": "Demos de producto",
+      "solutions": "Soluciones",
+      "contact": "Contacto"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacy": "Política de Privacidad",
+      "terms": "Términos de Servicio",
+      "cookies": "Política de Cookies"
+    },
+    "copyright": "Todos los derechos reservados.",
+    "tagline": "Hecho con dedicación para la industria del viaje.",
+    "social": {
+      "linkedin": "LinkedIn",
+      "instagram": "Instagram",
+      "youtube": "YouTube"
+    }
+  },
+  "videos": {
+    "badge": "Demos de producto",
+    "title": "Vea Pigomass en acción",
+    "description": "Vea recorridos de módulos de nuestro equipo de producto.",
+    "watchOnYoutube": "Reproducir video",
+    "channelCta": "Ver todos los videos en YouTube",
+    "items": {
+      "reservationOps": "Reserva y Operación",
+      "smartGuide": "App de Guía Turístico (Smart Guide)",
+      "quotation": "Cotizaciones de Tours",
+      "contract": "Gestión de Políticas y Contratos",
+      "guideAdvance": "Anticipo de Guía y Cierre de Cuentas",
+      "fpb": "Planificación Financiera y Presupuesto"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "legalPages": {
+    "privacy": {
+      "meta": {
+        "title": "Privacy Policy | Pigomass",
+        "description": "How Pigomass processes personal data collected through this website and the contact form.",
+        "keywords": "privacy policy, gdpr, personal data, pigomass"
+      },
+      "breadcrumbHome": "Home",
+      "breadcrumb": "Privacy Policy",
+      "title": "Privacy Policy",
+      "lastUpdated": "Last updated",
+      "lastUpdatedDate": "June 5, 2026",
+      "intro": "Pigomass respects your privacy. This policy explains how personal data collected on www.pigomass.com is processed.",
+      "sections": [
+        {
+          "title": "Data We Collect",
+          "body": "Through the contact form we may collect your name, email address, optional company name and message content. Technical logs (IP address, browser type, visit time) may be processed for security and analytics."
+        },
+        {
+          "title": "How We Use Data",
+          "body": "Collected data is used to respond to demo requests, manage sales and support processes, comply with legal obligations and improve service quality."
+        },
+        {
+          "title": "Data Sharing",
+          "body": "We do not sell personal data to third parties except where required by law. Service providers such as email infrastructure receive limited access only to deliver the service."
+        },
+        {
+          "title": "Retention",
+          "body": "Contact records are kept for a reasonable period depending on the nature of the request and deleted or anonymized when legal obligations expire."
+        },
+        {
+          "title": "Your Rights",
+          "body": "You may request access, correction, deletion or restriction of processing of your data. Contact us at sales@pigomass.com for any privacy-related request."
+        }
+      ]
+    },
+    "terms": {
+      "meta": {
+        "title": "Terms of Use | Pigomass",
+        "description": "Terms and conditions for using the Pigomass website.",
+        "keywords": "terms of use, pigomass, website terms"
+      },
+      "breadcrumbHome": "Home",
+      "breadcrumb": "Terms of Use",
+      "title": "Terms of Use",
+      "lastUpdated": "Last updated",
+      "lastUpdatedDate": "June 5, 2026",
+      "intro": "By using this website you agree to the following terms.",
+      "sections": [
+        {
+          "title": "Scope of Service",
+          "body": "This site provides information about Pigomass tourism ERP software. Software services are delivered under separate agreements via the erp.pigomass.com platform."
+        },
+        {
+          "title": "Intellectual Property",
+          "body": "Text, logos, visuals and product materials on this site belong to Pigomass. Unauthorized copying, distribution or commercial use is prohibited."
+        },
+        {
+          "title": "Limitation of Liability",
+          "body": "Site content is for general information only. Pigomass is not liable for indirect damages arising from use of this site. Technical interruptions may occur without prior notice."
+        },
+        {
+          "title": "External Links",
+          "body": "Links to third-party websites are provided for convenience. Pigomass is not responsible for the content of external sites."
+        },
+        {
+          "title": "Changes",
+          "body": "These terms may be updated. The current version is always published on this page."
+        }
+      ]
+    },
+    "cookies": {
+      "meta": {
+        "title": "Cookie Policy | Pigomass",
+        "description": "Information about cookies used on the Pigomass website.",
+        "keywords": "cookie policy, cookies, pigomass"
+      },
+      "breadcrumbHome": "Home",
+      "breadcrumb": "Cookie Policy",
+      "title": "Cookie Policy",
+      "lastUpdated": "Last updated",
+      "lastUpdatedDate": "June 5, 2026",
+      "intro": "This site may use cookies and similar technologies for essential functionality and analytics.",
+      "sections": [
+        {
+          "title": "Essential Cookies",
+          "body": "Required cookies enable core features such as language preference and session security. The site may not function properly without them."
+        },
+        {
+          "title": "Analytics Cookies",
+          "body": "In production we may use tools such as Vercel Analytics to collect anonymous visit statistics. This data is not used to identify individuals."
+        },
+        {
+          "title": "Managing Cookies",
+          "body": "You can delete or block cookies in your browser settings. Disabling analytics cookies does not affect core site functionality."
+        },
+        {
+          "title": "Contact",
+          "body": "For questions about cookies, email sales@pigomass.com."
+        }
+      ]
+    }
+  }
+}

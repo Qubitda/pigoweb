@@ -1,0 +1,105 @@
+{
+  "legalPages": {
+    "privacy": {
+      "meta": {
+        "title": "Gizlilik Politikası | Pigomass",
+        "description": "Pigomass web sitesi ve iletişim formu kapsamında kişisel verilerinizin nasıl işlendiğini açıklar.",
+        "keywords": "gizlilik politikası, kvkk, kişisel veri, pigomass"
+      },
+      "breadcrumbHome": "Ana Sayfa",
+      "breadcrumb": "Gizlilik Politikası",
+      "title": "Gizlilik Politikası",
+      "lastUpdated": "Son güncelleme",
+      "lastUpdatedDate": "5 Haziran 2026",
+      "intro": "Pigomass olarak gizliliğinize saygı duyuyoruz. Bu politika, www.pigomass.com üzerinden toplanan kişisel verilerin hangi amaçlarla işlendiğini açıklar.",
+      "sections": [
+        {
+          "title": "Toplanan Veriler",
+          "body": "İletişim formu aracılığıyla ad, e-posta adresi, isteğe bağlı şirket adı ve mesaj içeriği toplanabilir. Teknik loglar (IP adresi, tarayıcı türü, ziyaret zamanı) güvenlik ve analiz amacıyla işlenebilir."
+        },
+        {
+          "title": "Verilerin Kullanım Amaçları",
+          "body": "Toplanan veriler demo taleplerine yanıt vermek, satış ve destek süreçlerini yürütmek, yasal yükümlülükleri yerine getirmek ve hizmet kalitesini artırmak için kullanılır."
+        },
+        {
+          "title": "Veri Paylaşımı",
+          "body": "Kişisel verileriniz, yasal zorunluluklar dışında üçüncü taraflara satılmaz. E-posta altyapısı gibi hizmet sağlayıcılar yalnızca hizmet sunumu için sınırlı erişim alır."
+        },
+        {
+          "title": "Saklama Süresi",
+          "body": "İletişim kayıtları, talebin niteliğine göre makul süre boyunca saklanır; yasal zorunluluk sona erdiğinde silinir veya anonimleştirilir."
+        },
+        {
+          "title": "Haklarınız",
+          "body": "6698 sayılı KVKK kapsamında verilerinize erişme, düzeltme, silme ve işlemeye itiraz etme haklarına sahipsiniz. Talepleriniz için sales@pigomass.com adresine yazabilirsiniz."
+        }
+      ]
+    },
+    "terms": {
+      "meta": {
+        "title": "Kullanım Şartları | Pigomass",
+        "description": "Pigomass web sitesinin kullanım koşulları ve sorumluluk sınırları.",
+        "keywords": "kullanım şartları, pigomass, web sitesi koşulları"
+      },
+      "breadcrumbHome": "Ana Sayfa",
+      "breadcrumb": "Kullanım Şartları",
+      "title": "Kullanım Şartları",
+      "lastUpdated": "Son güncelleme",
+      "lastUpdatedDate": "5 Haziran 2026",
+      "intro": "Bu web sitesini kullanarak aşağıdaki şartları kabul etmiş sayılırsınız.",
+      "sections": [
+        {
+          "title": "Hizmet Kapsamı",
+          "body": "Bu site Pigomass turizm ERP yazılımı hakkında bilgilendirme amaçlıdır. Yazılım hizmetleri ayrı sözleşme ve erp.pigomass.com platformu üzerinden sunulur."
+        },
+        {
+          "title": "Fikri Mülkiyet",
+          "body": "Sitedeki metin, logo, görsel ve yazılım tanıtım materyalleri Pigomass'a aittir. İzinsiz kopyalama, dağıtma veya ticari kullanım yasaktır."
+        },
+        {
+          "title": "Sorumluluk Sınırı",
+          "body": "Site içeriği genel bilgilendirme niteliğindedir. Pigomass, site kullanımından doğabilecek dolaylı zararlardan sorumlu tutulamaz. Teknik kesintiler önceden bildirilmeksizin oluşabilir."
+        },
+        {
+          "title": "Bağlantılar",
+          "body": "Üçüncü taraf web sitelerine verilen bağlantılar bilgilendirme amaçlıdır; bu sitelerin içeriğinden Pigomass sorumlu değildir."
+        },
+        {
+          "title": "Değişiklikler",
+          "body": "Bu şartlar güncellenebilir. Güncel sürüm her zaman bu sayfada yayımlanır."
+        }
+      ]
+    },
+    "cookies": {
+      "meta": {
+        "title": "Çerez Politikası | Pigomass",
+        "description": "Pigomass web sitesinde kullanılan çerezler ve tercihleriniz hakkında bilgi.",
+        "keywords": "çerez politikası, cookies, pigomass"
+      },
+      "breadcrumbHome": "Ana Sayfa",
+      "breadcrumb": "Çerez Politikası",
+      "title": "Çerez Politikası",
+      "lastUpdated": "Son güncelleme",
+      "lastUpdatedDate": "5 Haziran 2026",
+      "intro": "Bu site, temel işlevler ve analiz için çerez ve benzeri teknolojiler kullanabilir.",
+      "sections": [
+        {
+          "title": "Zorunlu Çerezler",
+          "body": "Dil tercihi ve oturum güvenliği gibi temel site işlevleri için gerekli çerezler kullanılır. Bu çerezler olmadan site düzgün çalışmayabilir."
+        },
+        {
+          "title": "Analitik Çerezler",
+          "body": "Üretim ortamında Vercel Analytics gibi anonim ziyaret istatistikleri toplayan araçlar kullanılabilir. Bu veriler bireysel kimlik tespiti için kullanılmaz."
+        },
+        {
+          "title": "Çerezleri Yönetme",
+          "body": "Tarayıcı ayarlarınızdan çerezleri silebilir veya engelleyebilirsiniz. Analitik çerezleri devre dışı bırakmak site deneyimini etkilemez."
+        },
+        {
+          "title": "İletişim",
+          "body": "Çerezler hakkında sorularınız için sales@pigomass.com adresine yazabilirsiniz."
+        }
+      ]
+    }
+  }
+}

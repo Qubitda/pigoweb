@@ -1,0 +1,46 @@
+# Pigomass
+
+> Cloud-based tourism ERP software for tour operators, travel agencies and DMC companies.
+
+Pigomass unifies reservations, tour operations, supplier management, finance and reporting in one platform. The ecosystem includes Smart Guide (field operations mobile app) and Flight Back Office (airline ticketing).
+
+## Key pages
+
+- Home (English): https://www.pigomass.com/en
+- Home (Turkish): https://www.pigomass.com/tr
+- Home (German): https://www.pigomass.com/de
+- Home (Spanish): https://www.pigomass.com/es
+- Home (Arabic): https://www.pigomass.com/ar
+- Home (Japanese): https://www.pigomass.com/ja
+- Tourism ERP: https://www.pigomass.com/en/solutions/tourism-erp
+- Tour Operator Software: https://www.pigomass.com/en/solutions/tour-operator-software
+- DMC Software: https://www.pigomass.com/en/solutions/dmc-software
+- Travel Agency Software: https://www.pigomass.com/en/solutions/travel-agency-software
+
+## Contact
+
+- Email: sales@pigomass.com
+- Phone: +90 532 615 20 66
+- Website: https://www.pigomass.com
+- LinkedIn: https://tr.linkedin.com/company/pigomass
+- Instagram: https://www.instagram.com/pigomass/
+- YouTube: https://www.youtube.com/@Pigomass
+
+## Languages
+
+English (en), German (de), Spanish (es), Arabic (ar), Japanese (ja), Turkish (tr)
+
+## Sitemap
+
+- Pages: https://www.pigomass.com/sitemap.xml
+- Video: https://www.pigomass.com/video-sitemap.xml
+
+## Video
+
+- Introduction: https://www.youtube.com/watch?v=95kpjlPZcvY
+- Reservation & Operation: https://www.youtube.com/watch?v=ZgkSnWlKbMU
+- Smart Guide: https://www.youtube.com/watch?v=8DDXfglepw4
+- Tour Quotations: https://www.youtube.com/watch?v=H_mXjZKtiLA
+- Contract: https://www.youtube.com/watch?v=3ApTxhtqIKM
+- Guide Advance: https://www.youtube.com/watch?v=G84KP5JEQMA
+- Financial Planning & Budgeting: https://www.youtube.com/watch?v=1K1mwbgURZg

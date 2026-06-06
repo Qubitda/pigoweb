@@ -1,0 +1,105 @@
+{
+  "legalPages": {
+    "privacy": {
+      "meta": {
+        "title": "Política de privacidad | Pigomass",
+        "description": "Cómo Pigomass procesa los datos personales recopilados a través de este sitio web y el formulario de contacto.",
+        "keywords": "política de privacidad, rgpd, datos personales, pigomass"
+      },
+      "breadcrumbHome": "Inicio",
+      "breadcrumb": "Política de privacidad",
+      "title": "Política de privacidad",
+      "lastUpdated": "Última actualización",
+      "lastUpdatedDate": "5 de junio de 2026",
+      "intro": "Pigomass respeta su privacidad. Esta política explica cómo se procesan los datos personales recopilados en www.pigomass.com.",
+      "sections": [
+        {
+          "title": "Datos que recopilamos",
+          "body": "A través del formulario de contacto podemos recopilar su nombre, dirección de correo electrónico, nombre de empresa (opcional) y el contenido del mensaje. Los registros técnicos (dirección IP, tipo de navegador, hora de visita) pueden procesarse con fines de seguridad y análisis."
+        },
+        {
+          "title": "Cómo utilizamos los datos",
+          "body": "Los datos recopilados se utilizan para responder a solicitudes de demo, gestionar procesos de ventas y soporte, cumplir obligaciones legales y mejorar la calidad del servicio."
+        },
+        {
+          "title": "Compartición de datos",
+          "body": "No vendemos datos personales a terceros, salvo cuando la ley lo exija. Los proveedores de servicios, como la infraestructura de correo electrónico, reciben acceso limitado únicamente para prestar el servicio."
+        },
+        {
+          "title": "Conservación",
+          "body": "Los registros de contacto se conservan durante un periodo razonable según la naturaleza de la solicitud y se eliminan o anonimizan cuando expiran las obligaciones legales."
+        },
+        {
+          "title": "Sus derechos",
+          "body": "Puede solicitar acceso, rectificación, supresión o limitación del tratamiento de sus datos. Para cualquier consulta relacionada con la privacidad, escriba a sales@pigomass.com."
+        }
+      ]
+    },
+    "terms": {
+      "meta": {
+        "title": "Términos de uso | Pigomass",
+        "description": "Términos y condiciones para el uso del sitio web de Pigomass.",
+        "keywords": "términos de uso, pigomass, condiciones del sitio web"
+      },
+      "breadcrumbHome": "Inicio",
+      "breadcrumb": "Términos de uso",
+      "title": "Términos de uso",
+      "lastUpdated": "Última actualización",
+      "lastUpdatedDate": "5 de junio de 2026",
+      "intro": "Al utilizar este sitio web, acepta los siguientes términos.",
+      "sections": [
+        {
+          "title": "Alcance del servicio",
+          "body": "Este sitio proporciona información sobre el software ERP turístico Pigomass. Los servicios de software se prestan en virtud de acuerdos separados a través de la plataforma erp.pigomass.com."
+        },
+        {
+          "title": "Propiedad intelectual",
+          "body": "Los textos, logotipos, imágenes y materiales del producto en este sitio pertenecen a Pigomass. Queda prohibida la copia, distribución o uso comercial no autorizados."
+        },
+        {
+          "title": "Limitación de responsabilidad",
+          "body": "El contenido del sitio tiene carácter meramente informativo. Pigomass no se responsabiliza de los daños indirectos derivados del uso de este sitio. Pueden producirse interrupciones técnicas sin previo aviso."
+        },
+        {
+          "title": "Enlaces externos",
+          "body": "Los enlaces a sitios web de terceros se proporcionan por conveniencia. Pigomass no es responsable del contenido de sitios externos."
+        },
+        {
+          "title": "Modificaciones",
+          "body": "Estos términos pueden actualizarse. La versión vigente se publica siempre en esta página."
+        }
+      ]
+    },
+    "cookies": {
+      "meta": {
+        "title": "Política de cookies | Pigomass",
+        "description": "Información sobre las cookies utilizadas en el sitio web de Pigomass.",
+        "keywords": "política de cookies, cookies, pigomass"
+      },
+      "breadcrumbHome": "Inicio",
+      "breadcrumb": "Política de cookies",
+      "title": "Política de cookies",
+      "lastUpdated": "Última actualización",
+      "lastUpdatedDate": "5 de junio de 2026",
+      "intro": "Este sitio puede utilizar cookies y tecnologías similares para funcionalidades esenciales y análisis.",
+      "sections": [
+        {
+          "title": "Cookies esenciales",
+          "body": "Las cookies necesarias habilitan funciones básicas como la preferencia de idioma y la seguridad de la sesión. El sitio puede no funcionar correctamente sin ellas."
+        },
+        {
+          "title": "Cookies analíticas",
+          "body": "En producción podemos utilizar herramientas como Vercel Analytics para recopilar estadísticas de visitas anónimas. Estos datos no se utilizan para identificar a personas."
+        },
+        {
+          "title": "Gestión de cookies",
+          "body": "Puede eliminar o bloquear cookies en la configuración de su navegador. Desactivar las cookies analíticas no afecta a las funciones principales del sitio."
+        },
+        {
+          "title": "Contacto",
+          "body": "Para consultas sobre cookies, escriba a sales@pigomass.com."
+        }
+      ]
+    }
+  }
+}

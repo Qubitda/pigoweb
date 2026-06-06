@@ -1,0 +1,309 @@
+{
+  "common": {
+    "close": "閉じる"
+  },
+  "meta": {
+    "title": "Pigomass | 観光ERP・旅行業向けソフトウェア",
+    "description": "ツアーオペレーターと旅行代理店向けクラウド型観光ERP。予約、ツアー運用、航空券管理、会計を一つのプラットフォームで統合。",
+    "keywords": "観光erp, 旅行ソフト, ツアーオペレーター ソフト, 旅行代理店 システム, 予約システム, ツアー計画, dmc ソフト, クラウドerp",
+    "logoAlt": "Pigomass — 観光ERP・旅行ソフトウェア"
+  },
+  "header": {
+    "features": "機能",
+    "solutions": "ソリューション",
+    "contact": "お問い合わせ",
+    "login": "ログイン",
+    "ecosystem": "エコシステム",
+    "references": "導入実績",
+    "faq": "よくある質問",
+    "videos": "デモ",
+    "language": "言語",
+    "a11y": {
+      "openMenu": "メインメニューを開く",
+      "closeMenu": "メニューを閉じる"
+    }
+  },
+  "language": {
+    "label": "言語",
+    "select": "言語を選択",
+    "current": "現在の言語: {language}",
+    "switchTo": "{language}に切り替え"
+  },
+  "promo": {
+    "offer": {
+      "badge": "導入オファー",
+      "from": "",
+      "amount": "$50",
+      "period": "ユーザー / 月",
+      "headline": "クラウドベースの\n観光・旅行\nソリューション",
+      "cta": "デモを依頼",
+      "disclaimer": "開始価格。"
+    }
+  },
+  "hero": {
+    "badge": "観光業のデジタル変革",
+    "title": "クラウドベースの",
+    "titleHighlight": "観光・旅行",
+    "titleEnd": "ソリューション",
+    "description": "ツアーオペレーター、旅行代理店、DMC企業向けのクラウド型観光ERPソフトウェア。",
+    "getStarted": "今すぐ始める",
+    "watchVideo": "紹介動画を見る",
+    "videoSubtitle": "Pigomassのテクノロジーとプラットフォームの機能をご覧ください。"
+  },
+  "ecosystem": {
+    "badge": "私たちのエコシステム",
+    "title": "3つの製品。",
+    "titleHighlight": "1つの接続された旅行テクノロジープラットフォーム。",
+    "description": "本社から現場オペレーション、航空券管理まで、すべてのソリューションが単一のデータベース上で連携します。",
+    "products": {
+      "pigomass": {
+        "name": "Pigomass",
+        "tagline": "観光ERP・オペレーションプラットフォーム",
+        "role": "旅行ビジネスの中枢システム。",
+        "description": "CRM、見積、予約、サプライヤー、オペレーション、財務、レポートを1つのクラウドプラットフォームで管理。",
+        "modulesTitle": "主要モジュール",
+        "modules": ["CRM", "見積管理", "予約管理", "サプライヤー管理", "ツアーオペレーション", "コスト追跡", "財務モニタリング", "BI・レポーティング"],
+        "bestFor": "最適な対象:",
+        "audience": "旅行代理店 • DMC • ツアーオペレーター",
+        "cta": "詳細を見る"
+      },
+      "smartGuide": {
+        "name": "Smart Guide",
+        "tagline": "現場オペレーション向けモバイルアプリ",
+        "role": "ガイドと現場チームを本社に直接接続。",
+        "description": "経費を記録し、書類をアップロードし、現金の動きを監視し、オペレーションデータを即座に同期。",
+        "modulesTitle": "主要機能",
+        "modules": ["モバイル経費入力", "現金追跡", "オペレーション詳細", "書類アップロード", "即時コミュニケーション", "リアルタイム同期"],
+        "bestFor": "最適な対象:",
+        "audience": "ツアーガイド • ツアーリーダー • オペレーションチーム",
+        "cta": "Smart Guideを見る"
+      },
+      "flightBackOffice": {
+        "name": "Flight Back Office",
+        "tagline": "航空券・財務管理プラットフォーム",
+        "role": "航空券オペレーションとBSP財務ワークフロー専用ソリューション。",
+        "description": "チケット販売を追跡し、サプライヤーを照合し、回収を管理し、レポートを自動化。",
+        "modulesTitle": "コアモジュール",
+        "modules": ["チケット追跡", "航空券販売オペレーション", "回収管理", "サプライヤー照合", "財務モニタリング", "レポート", "Webサービス連携"],
+        "bestFor": "最適な対象:",
+        "audience": "航空券代理店 • コンソリデーター • 法人旅行",
+        "cta": "Flight Back Officeを見る"
+      }
+    },
+    "diagram": {
+      "title": "連携の仕組み",
+      "smartGuide": "Smart Guide",
+      "smartGuideSubtitle": "現場オペレーション",
+      "flightBackOffice": "Flight Back Office",
+      "flightSubtitle": "航空券",
+      "pigomass": "Pigomass",
+      "pigomassSubtitle": "コアERP",
+      "database": "単一データベース",
+      "financial": "単一の財務フロー",
+      "platform": "単一のオペレーションプラットフォーム"
+    },
+    "why": {
+      "title": "なぜ別々のシステムなのか？",
+      "problem": "多くの旅行会社は、オペレーション、現場チーム、航空券にそれぞれ異なるソフトウェアを使用しています。これによりデータの重複、手動レポート、不要な運用コストが発生します。",
+      "solution": "Pigomassエコシステムは、すべての部門を単一のクラウドプラットフォームで接続し、これらのサイロを解消します。",
+      "benefits": ["単一データベース", "単一ログイン", "単一の財務構造", "単一の信頼できる情報源"]
+    }
+  },
+  "references": {
+    "badge": "導入実績",
+    "title": "世界を代表する観光・旅行ブランドがPigomassを選ぶ",
+    "description": "Dorak Holding、H.I.S Global、Karavan、Marengo、Touch DMC、Bacchus Eventsなど、業界をリードする企業がPigomassで業務を管理しています。",
+    "logoAlt": "{name} — Pigomassのお客様"
+  },
+  "features": {
+    "title": "パワフルなモジュール",
+    "subtitle": "必要なものすべてが一つの屋根の下に",
+    "description": "Pigomassは、観光業界のすべてのニーズを満たす包括的なモジュール構造でビジネスプロセスを最適化します。",
+    "modules": {
+      "reservation": {
+        "title": "予約管理",
+        "description": "個人およびグループ予約、シリーズツアー、カスタムツアーを単一のプラットフォームから管理します。"
+      },
+      "operations": {
+        "title": "ツアーオペレーション",
+        "description": "インバウンドとアウトバウンドの運営、ガイドの割り当て、現場オペレーションを調整します。"
+      },
+      "crm": {
+        "title": "顧客関係管理（CRM）",
+        "description": "顧客データを一元管理し、販売機会を追跡します。"
+      },
+      "quotation": {
+        "title": "見積・契約",
+        "description": "プロフェッショナルな見積を作成し、契約プロセスをデジタルで管理します。"
+      },
+      "finance": {
+        "title": "財務・会計",
+        "description": "請求、回収、支払い追跡、会計業務を統合的に実行します。"
+      },
+      "reporting": {
+        "title": "BI・レポーティング",
+        "description": "詳細なレポートとビジネスインテリジェンス分析でデータ駆動の意思決定を行います。"
+      }
+    },
+    "allModules": "すべてのモジュール",
+    "moduleList": ["CRM", "人事", "プロジェクト管理", "アンケート", "見積", "契約", "予約", "オペレーション", "請求書", "会計", "回収", "請求書照合", "レポート", "B2B", "B2C"]
+  },
+  "solutions": {
+    "title": "ソリューション",
+    "subtitle": "あらゆるツアーオペレーション向けのカスタマイズソリューション",
+    "description": "活動分野に特化したモジュールとワークフローで最大の効率を実現。",
+    "highlights": [
+      "カスタムツアーとパッケージツアー",
+      "個人ツアーとグループツアー",
+      "定期ツアーとシリーズツアー",
+      "B2B・B2Cオペレーション"
+    ],
+    "items": {
+      "inbound": {
+        "title": "Inbound / Outbound Tour Operators",
+        "description": "インバウンドおよびアウトバウンドのツアーオペレーション向け予約・計画ツール。"
+      },
+      "dmc": {
+        "title": "DMC企業",
+        "description": "デスティネーション管理のための包括的な運営・サプライヤー管理。"
+      },
+      "mice": {
+        "title": "MICE・イベント",
+        "description": "会議、ミーティング、企業イベント組織向けの特別ソリューション。"
+      },
+      "education": {
+        "title": "教育ツアー",
+        "description": "学校・大学グループ向けの特別なツアー計画・管理ツール。"
+      },
+      "sports": {
+        "title": "スポーツツアー",
+        "description": "スポーツイベントとチーム旅行向けのカスタマイズモジュール。"
+      },
+      "health": {
+        "title": "医療ツーリズム",
+        "description": "医療ツーリズムオペレーション向けの統合ヘルスケア管理。"
+      }
+    },
+    "learnMore": "詳細を見る"
+  },
+  "contact": {
+    "title": "お問い合わせ",
+    "subtitle": "ご質問がありますか？お気軽にお問い合わせください",
+    "description": "専門チームがお手伝いする準備ができています。デモをリクエストするか、ご質問をお送りください。",
+    "form": {
+      "name": "お名前",
+      "namePlaceholder": "お名前を入力",
+      "email": "メールアドレス",
+      "emailPlaceholder": "example@company.com",
+      "company": "会社名",
+      "companyPlaceholder": "会社名",
+      "message": "メッセージ",
+      "messagePlaceholder": "どのようにお手伝いできますか？",
+      "submit": "メッセージを送信",
+      "sending": "送信中...",
+      "success": "メッセージが正常に送信されました。折り返しご連絡いたします。",
+      "privacyNotice": "お客様のデータはお問い合わせへの返答のみに使用します。<link>プライバシーポリシー</link>をご確認ください。",
+      "errors": {
+        "MISSING_FIELDS": "必須項目を入力してください。",
+        "INVALID_EMAIL": "有効なメールアドレスを入力してください。",
+        "FIELD_TOO_LONG": "メッセージが長すぎます。短くしてください。",
+        "EMAIL_NOT_CONFIGURED": "メールサービスがまだ設定されていません。sales@pigomass.com までご連絡ください。",
+        "SMTP_AUTH_FAILED": "メールサーバーが認証を拒否しました。Microsoft 365 管理者に sales@pigomass.com の SMTP AUTH 有効化を依頼するか、RESEND_API_KEY を設定してください。",
+        "RATE_LIMITED": "リクエストが多すぎます。しばらく待ってから再度お試しください。",
+        "TURNSTILE_REQUIRED": "セキュリティ確認を完了してください。",
+        "TURNSTILE_FAILED": "セキュリティ確認に失敗しました。もう一度お試しください。",
+        "SEND_FAILED": "送信に失敗しました。再試行するか sales@pigomass.com までご連絡ください。"
+      }
+    },
+    "info": {
+      "email": {
+        "title": "メール",
+        "value": "sales@pigomass.com"
+      },
+      "phone": {
+        "title": "電話",
+        "value": "+90 532 615 20 66"
+      }
+    },
+    "responseTime": "通常、数時間以内にご返信いたします。"
+  },
+  "cookies": {
+    "banner": {
+      "title": "Cookieを使用しています",
+      "description": "必須Cookieはサイトの動作に必要です。ご同意いただいた場合、匿名の分析Cookieも使用します。",
+      "acceptAll": "すべて同意",
+      "essentialOnly": "必須のみ",
+      "learnMore": "Cookieポリシー"
+    }
+  },
+  "announcement": {
+    "flightBackOffice": {
+      "badge": "新製品",
+      "title": "Flight Back Office",
+      "subtitle": "航空券とBSP財務ワークフロー — Pigomassエコシステムに。",
+      "cta": "見る",
+      "dismiss": "あとで",
+      "dismissAria": "お知らせを閉じる"
+    }
+  },
+  "notFound": {
+    "title": "ページが見つかりません",
+    "description": "お探しのページは存在しないか、移動された可能性があります。",
+    "backHome": "ホームに戻る"
+  },
+  "footer": {
+    "description": "観光・旅行業界向けクラウドベースERPソリューション。",
+    "product": {
+      "title": "製品",
+      "features": "機能",
+      "tourismErp": "観光ERP",
+      "tourOperator": "ツアーオペレーター向けソフト",
+      "dmcSoftware": "DMCソフトウェア",
+      "travelAgency": "旅行代理店向けソフト"
+    },
+    "company": {
+      "title": "会社",
+      "about": "会社概要",
+      "careers": "採用情報",
+      "blog": "ブログ",
+      "contact": "お問い合わせ"
+    },
+    "resources": {
+      "title": "リソース",
+      "faq": "FAQ",
+      "ecosystem": "エコシステム",
+      "references": "参考事例",
+      "videos": "製品デモ",
+      "solutions": "ソリューション",
+      "contact": "お問い合わせ"
+    },
+    "legal": {
+      "title": "法的情報",
+      "privacy": "プライバシーポリシー",
+      "terms": "利用規約",
+      "cookies": "Cookieポリシー"
+    },
+    "copyright": "全著作権所有。",
+    "tagline": "旅行業界のために丁寧に設計されました。",
+    "social": {
+      "linkedin": "LinkedIn",
+      "instagram": "Instagram",
+      "youtube": "YouTube"
+    }
+  },
+  "videos": {
+    "badge": "製品デモ",
+    "title": "Pigomassの実際の操作を見る",
+    "description": "製品チームによるモジュール紹介動画をご覧ください。",
+    "watchOnYoutube": "動画を再生",
+    "channelCta": "YouTubeですべての動画を見る",
+    "items": {
+      "reservationOps": "予約・オペレーション",
+      "smartGuide": "ツアーガイドアプリ（Smart Guide）",
+      "quotation": "ツアー見積",
+      "contract": "ポリシー・契約管理",
+      "guideAdvance": "ガイド前払い・勘定締め",
+      "fpb": "財務計画・予算管理"
+    }
+  }
+}

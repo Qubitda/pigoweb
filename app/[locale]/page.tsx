@@ -1,0 +1,59 @@
+import { setRequestLocale, getTranslations } from 'next-intl/server';
+import type { Metadata } from 'next';
+import type { Locale } from '@/i18n/config';
+import { buildPageMetadata } from '@/lib/seo';
+import { Header } from "@/components/header";
+import { SiteBrand } from "@/components/site-brand";
+import { Hero } from "@/components/hero";
+import { Ecosystem } from "@/components/ecosystem";
+import { References } from "@/components/references";
+import { Features } from "@/components/features";
+import { ProductVideos } from "@/components/product-videos";
+import { Solutions } from "@/components/solutions";
+import { Contact } from "@/components/contact";
+import { Faq } from "@/components/faq";
+import { Footer } from "@/components/footer";
+import { StructuredData } from "@/components/structured-data";
+import { FlightBackOfficeAnnouncement } from "@/components/flight-back-office-announcement";
+
+type Props = {
+  params: Promise<{ locale: string }>;
+};
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: 'meta' });
+
+  return buildPageMetadata(locale as Locale, {
+    title: t('title'),
+    description: t('description'),
+    keywords: t('keywords'),
+  });
+}
+
+export default async function Home({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
+  return (
+    <>
+      <StructuredData locale={locale} />
+      <main className="min-h-screen bg-background">
+      <Header
+        desktopBrand={<SiteBrand />}
+        mobileBrand={<SiteBrand />}
+      />
+      <Hero />
+      <Ecosystem />
+      <References />
+      <Features />
+      <ProductVideos />
+      <Solutions />
+      <Faq />
+      <Contact />
+      <Footer />
+      <FlightBackOfficeAnnouncement />
+    </main>
+    </>
+  );
+}

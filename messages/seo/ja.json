@@ -1,0 +1,187 @@
+{
+  "faq": {
+    "badge": "FAQ",
+    "title": "よくある質問",
+    "description": "Pigomass観光ERPソフトウェアに関するよくあるご質問にお答えします。",
+    "items": [
+      {
+        "question": "Pigomassとは何ですか？",
+        "answer": "Pigomassは、ツアーオペレーター、旅行代理店、DMC企業向けに開発されたクラウド型観光ERPソフトウェアです。予約、オペレーション、サプライヤー管理、財務、レポートを1つのプラットフォームに統合します。"
+      },
+      {
+        "question": "どの企業がPigomassを利用していますか？",
+        "answer": "Dorak Holding、H.I.S Global、Karavan Travel、Marengo、Touch DMC、Bacchus Eventsなど、業界をリードする観光ブランドがPigomassエコシステムを採用しています。"
+      },
+      {
+        "question": "Pigomassはクラウド型ですか？",
+        "answer": "はい。Pigomassは完全クラウド型です。インストール不要で、任意のブラウザからアクセスでき、オフィス、現場、リモートから同じデータにアクセスできます。"
+      },
+      {
+        "question": "Smart GuideとFlight Back Officeとは何ですか？",
+        "answer": "Smart Guideは現場ガイドおよびオペレーションチーム向けのモバイルアプリです。Flight Back Officeは航空券発券およびBSP財務ワークフロー専用モジュールです。いずれもPigomass ERPと同一データベースで動作します。"
+      },
+      {
+        "question": "インバウンド・アウトバウンドのツアーオペレーターに適していますか？",
+        "answer": "はい。Pigomassはインバウンド、アウトバウンド、MICE、教育旅行、スポーツツアー、メディカルツーリズムなど、幅広いオペレーションに対応しています。"
+      },
+      {
+        "question": "デモや料金の問い合わせ方法は？",
+        "answer": "ウェブサイトのお問い合わせフォームにご記入いただくか、sales@pigomass.com までメールでご連絡ください。通常、数時間以内にご返信いたします。"
+      }
+    ]
+  },
+  "seoPages": {
+    "tourismErp": {
+      "meta": {
+        "title": "観光ERPソフトウェア | Pigomass — クラウド型トラベルERP",
+        "description": "ツアーオペレーター・旅行代理店向けクラウド観光ERP。予約、オペレーション、会計、レポートを1つのプラットフォームで。Dorak Holding、Marengoが信頼。",
+        "keywords": "観光 erp, 旅行 erp ソフトウェア, クラウド erp 観光, ツアーオペレーター erp, 旅行代理店 erp, 観光管理ソフトウェア"
+      },
+      "breadcrumbHome": "ホーム",
+      "breadcrumbSolutions": "ソリューション",
+      "breadcrumb": "観光ERP",
+      "eyebrow": "観光ERPソフトウェア",
+      "h1": "観光業界向けクラウド型ERPソフトウェア",
+      "intro": "Pigomassは、ツアーオペレーターと旅行代理店が予約、計画、オペレーション、会計を単一のクラウドプラットフォームで管理できるようにします。散在するスプレッドシートやバラバラなツールの代わりに、唯一の信頼できる情報源を実現します。",
+      "sections": [
+        {
+          "title": "観光ERPとは？",
+          "body": "観光ERPは、旅行会社のCRM、見積、予約、サプライヤー、ツアーオペレーション、コスト管理、財務レポートを統合するエンタープライズソフトウェアです。Pigomassは業界特化型モジュールでこれらのプロセスを提供します。"
+        },
+        {
+          "title": "なぜPigomass観光ERP？",
+          "body": "Pigomassは汎用会計ソフトではありません。インバウンド/アウトバウンドツアー、グループ予約、サプライヤー照合、現場オペレーション向けに設計されています。Smart GuideモバイルアプリとFlight Back Officeがエンドツーエンドのエコシステムを完成させます。"
+        },
+        {
+          "title": "誰が利用すべきか？",
+          "body": "ツアーオペレーター、旅行代理店、DMC企業、MICE主催者、航空券代理店がPigomassで業務効率を向上できます。Dorak Holding、H.I.S Global、Karavan Travelなどのブランドがプラットフォームを積極的に利用しています。"
+        }
+      ],
+      "cta": {
+        "title": "観光ERPデモをリクエスト",
+        "description": "貴社向けにカスタマイズしたデモと料金プレゼンテーションをご用意します。",
+        "button": "お問い合わせ"
+      },
+      "relatedTitle": "関連ソリューション",
+      "related": [
+        { "label": "ツアーオペレーターソフトウェア", "slug": "tour-operator-software" },
+        { "label": "DMCソフトウェア", "slug": "dmc-software" },
+        { "label": "旅行代理店ソフトウェア", "slug": "travel-agency-software" }
+      ]
+    },
+    "tourOperator": {
+      "meta": {
+        "title": "ツアーオペレーターソフトウェア | Pigomass — 予約・オペレーション",
+        "description": "ツアーオペレーター向け予約、ツアー計画、コスト管理、オペレーションソフトウェア。インバウンド、アウトバウンド、グループ、シリーズツアーにPigomass。",
+        "keywords": "ツアーオペレーター ソフトウェア, ツアーオペレーション ソフトウェア, 予約ソフトウェア, ツアー計画, インバウンド ソフトウェア, アウトバウンド ソフトウェア"
+      },
+      "breadcrumbHome": "ホーム",
+      "breadcrumbSolutions": "ソリューション",
+      "breadcrumb": "ツアーオペレーターソフトウェア",
+      "eyebrow": "ツアーオペレーター",
+      "h1": "ツアーオペレーター向け予約・オペレーションソフトウェア",
+      "intro": "カスタムツアー、パッケージツアー、グループおよびシリーズオペレーションを1つのプラットフォームから管理。見積から予約、オペレーションから請求まで、すべてのプロセスがPigomassに統合されています。",
+      "sections": [
+        {
+          "title": "1画面でツアーオペレーションを管理",
+          "body": "予約、乗客リスト、ホテル・送迎の割当、ガイド計画、コスト計算 — すべてPigomassのツアーオペレーションモジュールで管理。散在するスプレッドシートは不要です。"
+        },
+        {
+          "title": "インバウンド・アウトバウンド対応",
+          "body": "インバウンド観光オペレーションからアウトバウンド出発ツアー、B2B代理店販売からB2C直販まで、すべてのチャネルに多通貨価格設定とサプライヤー照合をサポート。"
+        },
+        {
+          "title": "現場チームとの連携",
+          "body": "Smart Guideモバイルアプリで、ガイドが経費を入力し、書類をアップロードし、オペレーション詳細を本部に即時同期。データの重複や遅延がありません。"
+        }
+      ],
+      "cta": {
+        "title": "ツアーオペレーションをデジタル化",
+        "description": "Pigomassで運用コストを削減し、レポート速度を向上させましょう。",
+        "button": "デモをリクエスト"
+      },
+      "relatedTitle": "関連ソリューション",
+      "related": [
+        { "label": "観光ERPソフトウェア", "slug": "tourism-erp" },
+        { "label": "DMCソフトウェア", "slug": "dmc-software" },
+        { "label": "旅行代理店ソフトウェア", "slug": "travel-agency-software" }
+      ]
+    },
+    "dmcSoftware": {
+      "meta": {
+        "title": "DMCソフトウェア | Pigomass — デスティネーション管理ERP",
+        "description": "DMC企業向けサプライヤー管理、オペレーション計画、財務追跡ソフトウェア。Pigomassでデスティネーションオペレーションをスケール。",
+        "keywords": "dmc ソフトウェア, デスティネーション管理 ソフトウェア, dmc erp, サプライヤー管理 観光, インバウンド オペレーション ソフトウェア"
+      },
+      "breadcrumbHome": "ホーム",
+      "breadcrumbSolutions": "ソリューション",
+      "breadcrumb": "DMCソフトウェア",
+      "eyebrow": "DMC企業",
+      "h1": "DMC・デスティネーション管理向けERPソフトウェア",
+      "intro": "インバウンドオペレーション、サプライヤーネットワーク管理、グループ調整、財務照合 — DMC企業に必要なすべてのモジュールをPigomassで。",
+      "sections": [
+        {
+          "title": "サプライヤー・オペレーション管理",
+          "body": "ホテル、送迎会社、ガイド、アクティビティプロバイダーを1つのサプライヤーデータベースで管理。オペレーション割当とコスト配分を自動計算。"
+        },
+        {
+          "title": "グループ・シリーズオペレーション",
+          "body": "大規模グループオペレーションには、シリーズツアー計画、キャパシティ管理、リアルタイムのオペレーション可視性が不可欠です。Pigomassはこの規模での運用向けに設計されています。"
+        },
+        {
+          "title": "財務の透明性",
+          "body": "サプライヤー照合、入金追跡、マージン分析をリアルタイムレポートで提供。Touch DMCなどの主要DMCブランドがPigomassを選んでいます。"
+        }
+      ],
+      "cta": {
+        "title": "DMCオペレーションを強化",
+        "description": "Pigomassチームがデスティネーションオペレーション向けのカスタムデモをご用意します。",
+        "button": "お問い合わせ"
+      },
+      "relatedTitle": "関連ソリューション",
+      "related": [
+        { "label": "観光ERPソフトウェア", "slug": "tourism-erp" },
+        { "label": "ツアーオペレーターソフトウェア", "slug": "tour-operator-software" },
+        { "label": "旅行代理店ソフトウェア", "slug": "travel-agency-software" }
+      ]
+    },
+    "travelAgency": {
+      "meta": {
+        "title": "旅行代理店ソフトウェア | Pigomass — 予約ERP",
+        "description": "旅行代理店向けCRM、見積、予約、財務管理ソフトウェア。B2B・B2C販売チャネル向けPigomass観光ERP。",
+        "keywords": "旅行代理店 ソフトウェア, 代理店 予約システム, 旅行 crm, ツアー販売 ソフトウェア, 旅行代理店 erp"
+      },
+      "breadcrumbHome": "ホーム",
+      "breadcrumbSolutions": "ソリューション",
+      "breadcrumb": "旅行代理店ソフトウェア",
+      "eyebrow": "旅行代理店",
+      "h1": "旅行代理店向けCRM・予約ソフトウェア",
+      "intro": "顧客関係、見積作成、予約追跡、財務モニタリング — 旅行代理店のすべてのプロセスをPigomassでデジタル化。",
+      "sections": [
+        {
+          "title": "CRM・見積管理",
+          "body": "顧客履歴、見積テンプレート、承認ワークフローを1つのCRMモジュールで。営業チームが見積を迅速に作成し、コンバージョン率を追跡できます。"
+        },
+        {
+          "title": "予約・航空連携",
+          "body": "ツアー予約に加え、Flight Back Officeモジュールで航空券発券オペレーションとBSP財務ワークフローを同一プラットフォームで管理。"
+        },
+        {
+          "title": "レポート・ビジネスインテリジェンス",
+          "body": "売上パフォーマンス、マージン分析、オペレーションKPIをリアルタイムダッシュボードで表示。データに基づく意思決定を。"
+        }
+      ],
+      "cta": {
+        "title": "Pigomassで代理店を成長",
+        "description": "無料デモとニーズ評価についてお問い合わせください。",
+        "button": "今すぐ始める"
+      },
+      "relatedTitle": "関連ソリューション",
+      "related": [
+        { "label": "観光ERPソフトウェア", "slug": "tourism-erp" },
+        { "label": "ツアーオペレーターソフトウェア", "slug": "tour-operator-software" },
+        { "label": "DMCソフトウェア", "slug": "dmc-software" }
+      ]
+    }
+  }
+}

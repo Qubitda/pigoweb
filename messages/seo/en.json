@@ -1,0 +1,187 @@
+{
+  "faq": {
+    "badge": "FAQ",
+    "title": "Frequently Asked Questions",
+    "description": "Common questions about Pigomass tourism ERP software.",
+    "items": [
+      {
+        "question": "What is Pigomass?",
+        "answer": "Pigomass is a cloud-based tourism ERP software built for tour operators, travel agencies and DMC companies. It unifies reservations, operations, supplier management, finance and reporting in one platform."
+      },
+      {
+        "question": "Which companies use Pigomass?",
+        "answer": "Leading tourism brands including Dorak Holding, H.I.S Global, Karavan Travel, Marengo, Touch DMC and Bacchus Events rely on the Pigomass ecosystem."
+      },
+      {
+        "question": "Is Pigomass cloud-based?",
+        "answer": "Yes. Pigomass is fully cloud-based — no installation required, accessible from any browser, with teams accessing the same data from office, field or remote locations."
+      },
+      {
+        "question": "What are Smart Guide and Flight Back Office?",
+        "answer": "Smart Guide is a mobile app for field guides and operations teams. Flight Back Office is a dedicated module for airline ticketing and BSP financial workflows. Both run on the same database as Pigomass ERP."
+      },
+      {
+        "question": "Is it suitable for inbound and outbound tour operators?",
+        "answer": "Yes. Pigomass supports inbound, outbound, MICE, education tours, sports tours and medical tourism across a wide range of operations."
+      },
+      {
+        "question": "How do I request a demo or pricing?",
+        "answer": "Fill out the contact form on our website or email sales@pigomass.com. Our team typically responds within a few hours."
+      }
+    ]
+  },
+  "seoPages": {
+    "tourismErp": {
+      "meta": {
+        "title": "Tourism ERP Software | Pigomass — Cloud Travel ERP",
+        "description": "Cloud tourism ERP for tour operators and travel agencies. Reservations, operations, accounting and reporting in one platform. Trusted by Dorak Holding and Marengo.",
+        "keywords": "tourism erp, travel erp software, cloud erp tourism, tour operator erp, travel agency erp, tourism management software"
+      },
+      "breadcrumbHome": "Home",
+      "breadcrumbSolutions": "Solutions",
+      "breadcrumb": "Tourism ERP",
+      "eyebrow": "Tourism ERP Software",
+      "h1": "Cloud-Based ERP Software for the Tourism Industry",
+      "intro": "Pigomass helps tour operators and travel agencies manage reservations, planning, operations and accounting in a single cloud platform — one source of truth instead of scattered spreadsheets and disconnected tools.",
+      "sections": [
+        {
+          "title": "What is Tourism ERP?",
+          "body": "Tourism ERP is enterprise software that integrates CRM, quotations, reservations, suppliers, tour operations, cost tracking and financial reporting for travel companies. Pigomass delivers these processes with industry-specific modules."
+        },
+        {
+          "title": "Why Pigomass Tourism ERP?",
+          "body": "Pigomass is not generic accounting software — it is designed for inbound/outbound tours, group reservations, supplier reconciliation and field operations. Smart Guide mobile app and Flight Back Office complete the end-to-end ecosystem."
+        },
+        {
+          "title": "Who Should Use It?",
+          "body": "Tour operators, travel agencies, DMC companies, MICE organizers and air ticket agencies gain operational efficiency with Pigomass. Brands like Dorak Holding, H.I.S Global and Karavan Travel actively use the platform."
+        }
+      ],
+      "cta": {
+        "title": "Request a tourism ERP demo",
+        "description": "Our team will prepare a tailored demo and pricing presentation for your business.",
+        "button": "Contact Us"
+      },
+      "relatedTitle": "Related solutions",
+      "related": [
+        { "label": "Tour Operator Software", "slug": "tour-operator-software" },
+        { "label": "DMC Software", "slug": "dmc-software" },
+        { "label": "Travel Agency Software", "slug": "travel-agency-software" }
+      ]
+    },
+    "tourOperator": {
+      "meta": {
+        "title": "Tour Operator Software | Pigomass — Reservations & Operations",
+        "description": "Reservation, tour planning, cost tracking and operations software for tour operators. Inbound, outbound, group and series tours with Pigomass.",
+        "keywords": "tour operator software, tour operations software, reservation software, tour planning, inbound tour software, outbound tour software"
+      },
+      "breadcrumbHome": "Home",
+      "breadcrumbSolutions": "Solutions",
+      "breadcrumb": "Tour Operator Software",
+      "eyebrow": "Tour Operators",
+      "h1": "Reservation and Operations Software for Tour Operators",
+      "intro": "Manage custom tours, package tours, group and series operations from one platform. From quotation to reservation, operations to invoicing — all processes integrated in Pigomass.",
+      "sections": [
+        {
+          "title": "Manage Tour Operations from One Screen",
+          "body": "Reservations, passenger lists, hotel and transfer assignments, guide planning and cost calculations — all in the Pigomass tour operations module, not scattered spreadsheets."
+        },
+        {
+          "title": "Inbound and Outbound Support",
+          "body": "From incoming tourist operations to outbound departures, B2B agency sales to B2C direct sales — all channels supported with multi-currency pricing and supplier reconciliation."
+        },
+        {
+          "title": "Field Team Integration",
+          "body": "With Smart Guide mobile app, guides capture expenses, upload documents and sync operation details instantly to headquarters. No duplicate data or delays."
+        }
+      ],
+      "cta": {
+        "title": "Digitize your tour operations",
+        "description": "Reduce operational costs and accelerate reporting with Pigomass.",
+        "button": "Request a Demo"
+      },
+      "relatedTitle": "Related solutions",
+      "related": [
+        { "label": "Tourism ERP Software", "slug": "tourism-erp" },
+        { "label": "DMC Software", "slug": "dmc-software" },
+        { "label": "Travel Agency Software", "slug": "travel-agency-software" }
+      ]
+    },
+    "dmcSoftware": {
+      "meta": {
+        "title": "DMC Software | Pigomass — Destination Management ERP",
+        "description": "Supplier management, operation planning and financial tracking software for DMC companies. Scale destination operations with Pigomass.",
+        "keywords": "dmc software, destination management software, dmc erp, supplier management tourism, incoming operations software"
+      },
+      "breadcrumbHome": "Home",
+      "breadcrumbSolutions": "Solutions",
+      "breadcrumb": "DMC Software",
+      "eyebrow": "DMC Companies",
+      "h1": "ERP Software for DMC and Destination Management",
+      "intro": "Incoming operations, supplier network management, group coordination and financial reconciliation — all modules DMC companies need, in Pigomass.",
+      "sections": [
+        {
+          "title": "Supplier and Operations Management",
+          "body": "Hotels, transfer companies, guides and activity providers managed in one supplier database. Operation assignments and cost allocations calculated automatically."
+        },
+        {
+          "title": "Group and Series Operations",
+          "body": "High-volume group operations require series tour planning, capacity management and real-time operational visibility. Pigomass is built to work at this scale."
+        },
+        {
+          "title": "Financial Transparency",
+          "body": "Supplier reconciliation, collection tracking and margin analysis delivered through real-time reports. Leading DMC brands like Touch DMC choose Pigomass."
+        }
+      ],
+      "cta": {
+        "title": "Strengthen your DMC operations",
+        "description": "The Pigomass team will prepare a demo tailored to your destination operations.",
+        "button": "Get in Touch"
+      },
+      "relatedTitle": "Related solutions",
+      "related": [
+        { "label": "Tourism ERP Software", "slug": "tourism-erp" },
+        { "label": "Tour Operator Software", "slug": "tour-operator-software" },
+        { "label": "Travel Agency Software", "slug": "travel-agency-software" }
+      ]
+    },
+    "travelAgency": {
+      "meta": {
+        "title": "Travel Agency Software | Pigomass — Reservation ERP",
+        "description": "CRM, quotation, reservation and finance management software for travel agencies. Pigomass tourism ERP for B2B and B2C sales channels.",
+        "keywords": "travel agency software, agency reservation system, travel crm, tour sales software, travel agency erp"
+      },
+      "breadcrumbHome": "Home",
+      "breadcrumbSolutions": "Solutions",
+      "breadcrumb": "Travel Agency Software",
+      "eyebrow": "Travel Agencies",
+      "h1": "CRM and Reservation Software for Travel Agencies",
+      "intro": "Customer relationships, quotation preparation, reservation tracking and financial monitoring — digitize every process in your travel agency with Pigomass.",
+      "sections": [
+        {
+          "title": "CRM and Quotation Management",
+          "body": "Customer history, quotation templates and approval workflows in one CRM module. Your sales team produces quotes faster and tracks conversion rates."
+        },
+        {
+          "title": "Reservations and Airline Integration",
+          "body": "Alongside tour reservations, Flight Back Office module manages airline ticketing operations and BSP financial workflows on the same platform."
+        },
+        {
+          "title": "Reporting and Business Intelligence",
+          "body": "Sales performance, margin analysis and operational KPIs displayed on real-time dashboards. Make data-driven decisions."
+        }
+      ],
+      "cta": {
+        "title": "Grow your agency with Pigomass",
+        "description": "Contact us for a free demo and needs assessment.",
+        "button": "Get Started"
+      },
+      "relatedTitle": "Related solutions",
+      "related": [
+        { "label": "Tourism ERP Software", "slug": "tourism-erp" },
+        { "label": "Tour Operator Software", "slug": "tour-operator-software" },
+        { "label": "DMC Software", "slug": "dmc-software" }
+      ]
+    }
+  }
+}
