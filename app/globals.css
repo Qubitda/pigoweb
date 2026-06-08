@@ -94,9 +94,36 @@
     @apply font-sans overflow-x-clip;
     scroll-padding-top: 5.5rem;
   }
+  html[dir="rtl"] {
+    text-align: start;
+  }
+  html[lang="ja"] {
+    line-break: strict;
+    word-break: normal;
+  }
   body {
     @apply bg-background text-foreground overflow-x-clip;
     padding-left: env(safe-area-inset-left);
     padding-right: env(safe-area-inset-right);
   }
+}
+
+@layer components {
+  /* Section headings: centered in LTR, right-aligned block + text in RTL */
+  .section-intro {
+    @apply mx-auto max-w-2xl text-center;
+  }
+
+  [dir="rtl"] .section-intro {
+    @apply ms-0 me-auto text-start;
+  }
+
+  .section-copy {
+    @apply mx-auto max-w-2xl text-center;
+  }
+
+  [dir="rtl"] .section-copy {
+    @apply ms-0 me-auto text-start;
+  }
+
 }

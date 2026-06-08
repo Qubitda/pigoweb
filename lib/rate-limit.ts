@@ -9,8 +9,17 @@ const store = new Map<string, RateLimitEntry>()
 const WINDOW_MS = 15 * 60 * 1000
 const MAX_REQUESTS = 5
 
+function pruneExpiredEntries(now: number) {
+  for (const [key, entry] of store) {
+    if (now >= entry.resetAt) {
+      store.delete(key)
+    }
+  }
+}
+
 export function checkRateLimit(key: string): { allowed: boolean; retryAfterSec?: number } {
   const now = Date.now()
+  pruneExpiredEntries(now)
   const entry = store.get(key)
 
   if (!entry || now >= entry.resetAt) {

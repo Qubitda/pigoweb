@@ -1,5 +1,7 @@
+"use client"
+
 import Image from "next/image"
-import { getTranslations } from "next-intl/server"
+import { useTranslations } from "next-intl"
 import { Link } from "@/i18n/navigation"
 import { Check, Plane, Smartphone } from "lucide-react"
 import { buttonVariants } from "@/components/ui/button"
@@ -10,9 +12,9 @@ const productKeys = ["smartGuide", "pigomass", "flightBackOffice"] as const
 
 type ProductKey = (typeof productKeys)[number]
 
-export async function Ecosystem() {
-  const t = await getTranslations("ecosystem")
-  const tMeta = await getTranslations("meta")
+export function Ecosystem() {
+  const t = useTranslations("ecosystem")
+  const tMeta = useTranslations("meta")
 
   const productLogos: Partial<
     Record<ProductKey, { src: string; width: number; height: number; alt: string }>
@@ -29,7 +31,7 @@ export async function Ecosystem() {
   return (
     <section id="ecosystem" className="relative py-16 sm:py-20 lg:py-32">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-2xl text-center">
+        <div className="section-intro">
           <p className="text-sm font-semibold uppercase tracking-wider text-accent">
             {t("badge")}
           </p>
@@ -59,7 +61,7 @@ export async function Ecosystem() {
                 )}
               >
                 {isHub && (
-                  <div className="absolute -top-4 left-1/2 -translate-x-1/2">
+                  <div className="absolute -top-4 start-1/2 -translate-x-1/2">
                     <span className="inline-flex items-center rounded-full bg-accent px-4 py-1 text-sm font-medium text-white">
                       {t("diagram.pigomassSubtitle")}
                     </span>
@@ -139,12 +141,12 @@ export async function Ecosystem() {
           })}
         </div>
 
-        <p className="mx-auto mt-12 max-w-2xl text-center text-sm font-medium text-muted-foreground">
+        <p className="section-copy mt-12 text-sm font-medium text-muted-foreground">
           {t("diagram.database")} · {t("diagram.financial")} ·{" "}
           <span className="text-accent">{t("diagram.platform")}</span>
         </p>
 
-        <div className="mx-auto mt-20 max-w-3xl text-center">
+        <div className="section-intro mt-20 max-w-3xl">
           <h3 className="text-2xl font-bold text-foreground sm:text-3xl">
             {t("why.title")}
           </h3>
@@ -155,7 +157,7 @@ export async function Ecosystem() {
             {t("why.solution")}
           </p>
 
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 rtl:justify-start">
             {benefits.map((benefit) => (
               <span
                 key={benefit}

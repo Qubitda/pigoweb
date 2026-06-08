@@ -1,41 +1,15 @@
 import type { Metadata, Viewport } from 'next'
-import { Geist, Noto_Sans_Arabic, Noto_Sans_JP } from 'next/font/google'
+import Script from 'next/script'
 import { getLocale } from 'next-intl/server'
 import { localeDirections, type Locale } from '@/i18n/config'
+import {
+  geistSans,
+  localeFontFamily,
+  notoArabic,
+  notoJapanese,
+} from '@/lib/fonts'
 import { siteUrl } from '@/lib/site'
 import './globals.css'
-
-const geistSans = Geist({
-  variable: '--font-geist-sans',
-  subsets: ['latin'],
-  display: 'swap',
-})
-const notoArabic = Noto_Sans_Arabic({
-  variable: '--font-arabic',
-  subsets: ['arabic'],
-  weight: ['400', '700'],
-  display: 'swap',
-})
-const notoJapanese = Noto_Sans_JP({
-  variable: '--font-japanese',
-  subsets: ['latin'],
-  weight: ['400', '700'],
-  preload: false,
-  display: 'swap',
-  fallback: [
-    'Hiragino Sans',
-    'Hiragino Kaku Gothic ProN',
-    'Yu Gothic UI',
-    'Meiryo',
-    'sans-serif',
-  ],
-})
-
-function localeFontVariables(locale: Locale) {
-  if (locale === 'ar') return notoArabic.variable
-  if (locale === 'ja') return notoJapanese.variable
-  return geistSans.variable
-}
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -73,21 +47,15 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode
 }>) {
-  const locale = await getLocale()
-  const dir = localeDirections[locale as Locale] ?? 'ltr'
-  const fontFamily =
-    locale === 'ar'
-      ? 'var(--font-arabic)'
-      : locale === 'ja'
-        ? 'var(--font-japanese)'
-        : 'var(--font-geist-sans)'
+  const locale = (await getLocale()) as Locale
+  const dir = localeDirections[locale] ?? 'ltr'
 
   return (
     <html
       lang={locale}
       dir={dir}
       suppressHydrationWarning
-      className={`${localeFontVariables(locale as Locale)} bg-background`}
+      className={`${geistSans.variable} ${notoArabic.variable} ${notoJapanese.variable} bg-background`}
     >
       <head>
         <link rel="preconnect" href="https://i.ytimg.com" />
@@ -95,9 +63,14 @@ export default async function RootLayout({
       </head>
       <body
         className="font-sans antialiased"
-        style={{ fontFamily }}
+        style={{ fontFamily: localeFontFamily(locale) }}
         suppressHydrationWarning
       >
+        {process.env.NODE_ENV === 'development' && (
+          <Script id="strip-cursor-dev-refs" strategy="beforeInteractive">
+            {`(function(){function strip(){document.querySelectorAll("[data-cursor-ref]").forEach(function(el){el.removeAttribute("data-cursor-ref")})}strip();new MutationObserver(strip).observe(document.documentElement,{subtree:true,attributes:true,attributeFilter:["data-cursor-ref"]})})();`}
+          </Script>
+        )}
         {children}
       </body>
     </html>

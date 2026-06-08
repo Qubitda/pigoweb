@@ -1,13 +1,15 @@
-import { getTranslations } from "next-intl/server"
+"use client"
+
+import { useTranslations } from "next-intl"
 import { Link } from "@/i18n/navigation"
 import { Logo } from "@/components/logo"
 import { FooterLanguageSwitcher } from "@/components/footer-language-switcher"
 import { socialLinks } from "@/lib/videos"
 
-export async function Footer() {
-  const t = await getTranslations("footer")
-  const tMeta = await getTranslations("meta")
-  const tLanguage = await getTranslations("language")
+export function Footer() {
+  const t = useTranslations("footer")
+  const tMeta = useTranslations("meta")
+  const tLanguage = useTranslations("language")
 
   return (
     <footer className="border-t border-border bg-background">
@@ -129,7 +131,7 @@ export async function Footer() {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 sm:mt-12 sm:flex-row">
           <p className="text-center text-sm text-muted-foreground sm:text-start">{t("tagline")}</p>
-          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 sm:justify-end">
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 sm:justify-end rtl:sm:justify-start">
             <Link href="/legal/privacy" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
               {t("legal.privacy")}
             </Link>

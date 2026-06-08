@@ -18,7 +18,7 @@ export function Faq() {
   return (
     <section id="faq" className="relative py-16 sm:py-20 lg:py-32">
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-        <div className="text-center">
+        <div className="section-intro">
           <p className="text-sm font-semibold uppercase tracking-wider text-accent">
             {t("badge")}
           </p>

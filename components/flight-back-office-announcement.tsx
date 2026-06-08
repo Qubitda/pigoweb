@@ -8,7 +8,11 @@ import {
   COOKIE_CONSENT_EVENT,
   getStoredConsent,
 } from "@/lib/cookie-consent"
-import { isFlightBackOfficeAnnouncementEnabled } from "@/lib/product-announcement"
+import {
+  dismissFlightBackOfficeAnnouncement,
+  isFlightBackOfficeAnnouncementDismissed,
+  isFlightBackOfficeAnnouncementEnabled,
+} from "@/lib/product-announcement"
 import { useFocusTrap } from "@/lib/use-focus-trap"
 import { cn } from "@/lib/utils"
 
@@ -35,8 +39,11 @@ export function FlightBackOfficeAnnouncement() {
     openTimerRef.current = window.setTimeout(() => setOpen(true), OPEN_DELAY_MS)
   }, [clearOpenTimer])
 
-  const close = useCallback(() => {
+  const close = useCallback((persist = false) => {
     clearOpenTimer()
+    if (persist) {
+      dismissFlightBackOfficeAnnouncement()
+    }
     setEntered(false)
     setOpen(false)
   }, [clearOpenTimer])
@@ -48,16 +55,20 @@ export function FlightBackOfficeAnnouncement() {
     })
   }, [close])
 
-  useFocusTrap(dialogRef, open, close)
+  useFocusTrap(dialogRef, open, () => close())
 
   useEffect(() => {
     if (!isFlightBackOfficeAnnouncementEnabled()) return
 
-    if (getStoredConsent() !== null) {
+    if (getStoredConsent() !== null && !isFlightBackOfficeAnnouncementDismissed()) {
       scheduleOpen()
     }
 
-    const onConsent = () => scheduleOpen()
+    const onConsent = () => {
+      if (!isFlightBackOfficeAnnouncementDismissed()) {
+        scheduleOpen()
+      }
+    }
     window.addEventListener(COOKIE_CONSENT_EVENT, onConsent)
 
     return () => {
@@ -95,7 +106,7 @@ export function FlightBackOfficeAnnouncement() {
         "fixed inset-0 z-[90] flex items-center justify-center p-4 pb-[max(1rem,env(safe-area-inset-bottom))] transition-opacity duration-300",
         entered ? "bg-black/55 opacity-100" : "bg-black/0 opacity-0"
       )}
-      onClick={close}
+      onClick={() => close()}
       role="presentation"
     >
       <div
@@ -112,12 +123,12 @@ export function FlightBackOfficeAnnouncement() {
         <div className="absolute -inset-px rounded-2xl bg-gradient-to-br from-accent via-accent/60 to-accent/20 opacity-90 blur-sm" />
 
         <div className="relative overflow-hidden rounded-2xl border border-accent/50 bg-gradient-to-br from-[#0d2840] via-card to-card px-5 py-6 shadow-[0_0_40px_rgba(91,196,233,0.3)] sm:px-7 sm:py-8">
-          <div className="absolute -right-8 -top-8 h-28 w-28 rounded-full bg-accent/20 blur-2xl" />
+          <div className="absolute -end-8 -top-8 h-28 w-28 rounded-full bg-accent/20 blur-2xl" />
 
           <button
             ref={closeButtonRef}
             type="button"
-            onClick={close}
+            onClick={() => close(true)}
             className="absolute end-2 top-2 z-10 inline-flex min-h-10 min-w-10 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-white/10 hover:text-foreground"
             aria-label={t("dismissAria")}
           >
@@ -154,7 +165,7 @@ export function FlightBackOfficeAnnouncement() {
             </Button>
             <button
               type="button"
-              onClick={close}
+              onClick={() => close(true)}
               className="min-h-10 text-sm text-muted-foreground transition-colors hover:text-foreground"
             >
               {t("dismiss")}

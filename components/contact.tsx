@@ -150,7 +150,8 @@ export function Contact() {
                   </p>
                   <a
                     href="mailto:sales@pigomass.com"
-                    className="text-muted-foreground transition-colors hover:text-accent"
+                    dir="ltr"
+                    className="inline-block text-muted-foreground transition-colors hover:text-accent"
                   >
                     {t("info.email.value")}
                   </a>
@@ -169,7 +170,8 @@ export function Contact() {
                     href={contactWhatsAppUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-muted-foreground transition-colors hover:text-accent"
+                    dir="ltr"
+                    className="inline-block text-muted-foreground transition-colors hover:text-accent"
                   >
                     {t("info.phone.value")}
                   </a>
@@ -209,6 +211,7 @@ export function Contact() {
                   onChange={(e) => updateField("name", e.target.value)}
                   className="w-full rounded-lg border border-border bg-background px-4 py-3 text-foreground placeholder:text-muted-foreground focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
                   placeholder={t("form.namePlaceholder")}
+                  autoComplete="name"
                   required
                   disabled={status === "loading"}
                 />
@@ -224,10 +227,12 @@ export function Contact() {
                 <input
                   type="email"
                   id="email"
+                  dir="ltr"
                   value={formData.email}
                   onChange={(e) => updateField("email", e.target.value)}
                   className="w-full rounded-lg border border-border bg-background px-4 py-3 text-foreground placeholder:text-muted-foreground focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
                   placeholder={t("form.emailPlaceholder")}
+                  autoComplete="email"
                   required
                   disabled={status === "loading"}
                 />
@@ -247,6 +252,7 @@ export function Contact() {
                   onChange={(e) => updateField("company", e.target.value)}
                   className="w-full rounded-lg border border-border bg-background px-4 py-3 text-foreground placeholder:text-muted-foreground focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent"
                   placeholder={t("form.companyPlaceholder")}
+                  autoComplete="organization"
                   disabled={status === "loading"}
                 />
               </div>

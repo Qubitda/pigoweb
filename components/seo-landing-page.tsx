@@ -77,7 +77,7 @@ export async function SeoLandingPage({ locale, slug }: SeoLandingPageProps) {
             ))}
           </div>
 
-          <div className="mt-12 rounded-2xl border border-accent/30 bg-accent/5 p-5 text-center sm:mt-16 sm:p-8">
+          <div className="mt-12 rounded-2xl border border-accent/30 bg-accent/5 p-5 text-center sm:mt-16 sm:p-8 rtl:text-start">
             <h2 className="text-lg font-bold text-foreground sm:text-xl">{t("cta.title")}</h2>
             <p className="mt-3 text-sm text-muted-foreground sm:text-base">{t("cta.description")}</p>
             <Link

@@ -1,4 +1,6 @@
-import { getTranslations } from "next-intl/server"
+"use client"
+
+import { useTranslations } from "next-intl"
 import { Link } from "@/i18n/navigation"
 import { 
   Building2, 
@@ -20,8 +22,8 @@ const solutionIcons = {
   health: HeartPulse
 }
 
-export async function Solutions() {
-  const t = await getTranslations("solutions")
+export function Solutions() {
+  const t = useTranslations("solutions")
   
   const solutionKeys = ['inbound', 'dmc', 'mice', 'education', 'sports', 'health'] as const
 

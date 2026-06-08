@@ -23,7 +23,7 @@ export function ProductVideos() {
     <>
       <section id="videos" className="relative scroll-mt-20 bg-secondary/20 py-16 sm:py-20 lg:scroll-mt-24 lg:py-32">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-2xl text-center">
+          <div className="section-intro">
             <p className="text-sm font-semibold uppercase tracking-wider text-accent">
               {t("badge")}
             </p>
@@ -74,7 +74,7 @@ export function ProductVideos() {
             })}
           </div>
 
-          <p className="mx-auto mt-8 max-w-2xl text-center text-sm text-muted-foreground">
+          <p className="section-copy mt-8 text-sm text-muted-foreground">
             <a
               href={socialLinks.youtube}
               target="_blank"

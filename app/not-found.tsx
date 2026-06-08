@@ -29,7 +29,7 @@ export default async function NotFound() {
 
   return (
     <main className="flex min-h-screen items-center justify-center bg-background px-6">
-      <div className="mx-auto max-w-md text-center">
+      <div className="section-intro max-w-md">
         <p className="text-sm font-semibold uppercase tracking-wider text-accent">404</p>
         <h1 className="mt-2 text-3xl font-bold text-foreground">{copy.title}</h1>
         <p className="mt-4 text-muted-foreground">{copy.description}</p>

@@ -1,7 +1,9 @@
-import { getTranslations } from "next-intl/server"
+"use client"
 
-export async function SkipLink() {
-  const t = await getTranslations("common.a11y")
+import { useTranslations } from "next-intl"
+
+export function SkipLink() {
+  const t = useTranslations("common.a11y")
 
   return (
     <a

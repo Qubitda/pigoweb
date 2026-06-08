@@ -5,6 +5,7 @@ import { routing } from '@/i18n/routing'
 import type { Locale } from '@/i18n/config'
 import { CookieConsent } from '@/components/cookie-consent'
 import { ConsentAwareAnalytics } from '@/components/consent-aware-analytics'
+import { LocaleDocumentSync } from '@/components/locale-document-sync'
 import { WhatsAppFloat } from '@/components/whatsapp-float'
 
 export function generateStaticParams() {
@@ -28,6 +29,7 @@ export default async function LocaleLayout({ children, params }: Props) {
 
   return (
     <NextIntlClientProvider key={locale} locale={locale} messages={messages}>
+      <LocaleDocumentSync />
       {children}
       <WhatsAppFloat />
       <CookieConsent />

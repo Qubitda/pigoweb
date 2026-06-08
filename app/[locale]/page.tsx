@@ -1,4 +1,3 @@
-import dynamic from 'next/dynamic';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import type { Metadata } from 'next';
 import type { Locale } from '@/i18n/config';
@@ -9,19 +8,14 @@ import { Hero } from "@/components/hero";
 import { Ecosystem } from "@/components/ecosystem";
 import { References } from "@/components/references";
 import { Features } from "@/components/features";
+import { ProductVideos } from "@/components/product-videos";
 import { Solutions } from "@/components/solutions";
+import { Faq } from "@/components/faq";
+import { Contact } from "@/components/contact";
 import { Footer } from "@/components/footer";
 import { StructuredData } from "@/components/structured-data";
 import { SkipLink } from "@/components/skip-link";
 import { FlightBackOfficeAnnouncementLazy } from '@/components/flight-back-office-announcement-lazy';
-
-const ProductVideos = dynamic(
-  () => import('@/components/product-videos').then((m) => m.ProductVideos)
-);
-
-const Faq = dynamic(() => import('@/components/faq').then((m) => m.Faq));
-
-const Contact = dynamic(() => import('@/components/contact').then((m) => m.Contact));
 
 type Props = {
   params: Promise<{ locale: string }>;

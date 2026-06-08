@@ -1,5 +1,7 @@
+"use client"
+
 import Image from "next/image"
-import { getTranslations } from "next-intl/server"
+import { useTranslations } from "next-intl"
 import { cn } from "@/lib/utils"
 
 type Partner = {
@@ -77,13 +79,13 @@ function partnerLogoClassName(partner: Partner) {
   return partnerLogoClass
 }
 
-export async function References() {
-  const t = await getTranslations("references")
+export function References() {
+  const t = useTranslations("references")
 
   return (
     <section id="references" className="relative border-y border-border/60 bg-muted/30 py-16 sm:py-20 lg:py-32">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-2xl text-center">
+        <div className="section-intro">
           <p className="text-sm font-semibold uppercase tracking-wider text-accent">
             {t("badge")}
           </p>
