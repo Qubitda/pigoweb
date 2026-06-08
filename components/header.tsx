@@ -7,9 +7,8 @@ import { Menu, X } from "lucide-react"
 import { Link } from "@/i18n/navigation"
 import { buttonVariants } from "@/components/ui/button"
 import { LanguageSwitcher } from "@/components/language-switcher"
+import { loginUrl } from "@/lib/site"
 import { cn } from "@/lib/utils"
-
-const ERP_LOGIN_URL = "https://erp.pigomass.com"
 
 type HeaderProps = {
   desktopBrand: ReactNode
@@ -87,7 +86,7 @@ export function Header({ desktopBrand, mobileBrand }: HeaderProps) {
           <LanguageSwitcher />
 
           <a
-            href={ERP_LOGIN_URL}
+            href={loginUrl}
             className={cn(
               buttonVariants({ variant: "ghost" }),
               "text-muted-foreground hover:text-foreground"
@@ -150,7 +149,7 @@ export function Header({ desktopBrand, mobileBrand }: HeaderProps) {
 
                 <div className="py-6">
                   <a
-                    href={ERP_LOGIN_URL}
+                    href={loginUrl}
                     className={cn(
                       buttonVariants({ variant: "ghost" }),
                       "flex min-h-11 w-full items-center justify-center text-muted-foreground hover:text-foreground"

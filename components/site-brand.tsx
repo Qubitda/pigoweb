@@ -12,7 +12,7 @@ export async function SiteBrand({ className }: SiteBrandProps) {
 
   return (
     <Link href="/" className={cn("inline-flex items-center", className)} aria-label="Pigomass">
-      <Logo variant="full" size="header" alt={t("logoAlt")} />
+      <Logo variant="full" size="header" priority alt={t("logoAlt")} />
     </Link>
   )
 }

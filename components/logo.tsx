@@ -34,6 +34,12 @@ const intrinsicSizes = {
   footer: { width: 180, height: 52 },
 } as const
 
+function imageLoadProps(priority: boolean) {
+  return priority
+    ? { priority: true as const, loading: "eager" as const, fetchPriority: "high" as const }
+    : { loading: "lazy" as const }
+}
+
 export function Logo({
   variant = "full",
   size = "header",
@@ -41,6 +47,9 @@ export function Logo({
   priority = false,
   alt = "Pigomass",
 }: LogoProps) {
+  const eager = priority || (variant === "cloud" && size === "hero")
+  const load = imageLoadProps(eager)
+
   if (variant === "icon") {
     const dims = intrinsicSizes.icon
     return (
@@ -50,7 +59,7 @@ export function Logo({
         width={dims.width}
         height={dims.height}
         className={cn(sizeClasses.icon, imageBlend, className)}
-        priority={priority}
+        {...load}
         unoptimized
       />
     )
@@ -70,7 +79,7 @@ export function Logo({
           "drop-shadow-[0_0_24px_rgba(91,196,233,0.35)]",
           className
         )}
-        priority={priority}
+        {...load}
         unoptimized
       />
     )
@@ -91,7 +100,7 @@ export function Logo({
       width={dims.width}
       height={dims.height}
       className={cn(sizeClasses[size], imageBlend, className)}
-      priority={priority}
+      {...load}
       unoptimized
     />
   )

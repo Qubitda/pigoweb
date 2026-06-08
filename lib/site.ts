@@ -15,6 +15,8 @@ export const contactPhone = "+905326152066"
 
 export const contactWhatsAppUrl = `https://wa.me/${contactPhone.replace(/\D/g, "")}`
 
+export const loginUrl = "https://demo.pigomass.com/"
+
 export function localePath(locale: Locale, path = "") {
   const normalized = path.startsWith("/") ? path : path ? `/${path}` : ""
   return `/${locale}${normalized}`
