@@ -208,7 +208,7 @@
         "INVALID_EMAIL": "有効なメールアドレスを入力してください。",
         "FIELD_TOO_LONG": "メッセージが長すぎます。短くしてください。",
         "EMAIL_NOT_CONFIGURED": "メールサービスがまだ設定されていません。sales@pigomass.com までご連絡ください。",
-        "SMTP_AUTH_FAILED": "メールサーバーが認証を拒否しました。Microsoft 365 管理者に sales@pigomass.com の SMTP AUTH 有効化を依頼するか、RESEND_API_KEY を設定してください。",
+        "SMTP_AUTH_FAILED": "メールの OAuth 認証に失敗しました。SMTP_OAUTH_* 環境変数を確認するか、RESEND_API_KEY を設定してください。",
         "RATE_LIMITED": "リクエストが多すぎます。しばらく待ってから再度お試しください。",
         "TURNSTILE_REQUIRED": "セキュリティ確認を完了してください。",
         "TURNSTILE_FAILED": "セキュリティ確認に失敗しました。もう一度お試しください。",
@@ -222,11 +222,14 @@
         "value": "sales@pigomass.com"
       },
       "phone": {
-        "title": "電話",
+        "title": "WhatsApp",
         "value": "+90 532 615 20 66"
       }
     },
     "responseTime": "通常、数時間以内にご返信いたします。"
+  },
+  "whatsapp": {
+    "floatLabel": "お問い合わせ"
   },
   "cookies": {
     "banner": {

@@ -9,6 +9,7 @@ import {
   TurnstileField,
   type TurnstileHandle,
 } from "@/components/turnstile-widget"
+import { contactWhatsAppUrl } from "@/lib/site"
 import { getTurnstileSiteKey, isTurnstileRequired } from "@/lib/turnstile"
 import { cn } from "@/lib/utils"
 
@@ -165,7 +166,9 @@ export function Contact() {
                     {t("info.phone.title")}
                   </p>
                   <a
-                    href="tel:+905326152066"
+                    href={contactWhatsAppUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="text-muted-foreground transition-colors hover:text-accent"
                   >
                     {t("info.phone.value")}

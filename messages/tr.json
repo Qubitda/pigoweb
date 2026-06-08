@@ -208,7 +208,7 @@
         "INVALID_EMAIL": "Geçerli bir e-posta adresi girin.",
         "FIELD_TOO_LONG": "Mesajınız çok uzun. Lütfen kısaltın.",
         "EMAIL_NOT_CONFIGURED": "E-posta servisi henüz yapılandırılmamış. Lütfen sales@pigomass.com adresine yazın.",
-        "SMTP_AUTH_FAILED": "E-posta sunucusu kimlik doğrulamayı reddetti. Microsoft 365 yöneticinizden sales@pigomass.com için SMTP AUTH açılmasını isteyin veya RESEND_API_KEY kullanın.",
+        "SMTP_AUTH_FAILED": "E-posta OAuth kimlik doğrulaması başarısız. .env dosyasındaki SMTP_OAUTH_* değişkenlerini kontrol edin veya RESEND_API_KEY kullanın.",
         "RATE_LIMITED": "Çok fazla istek gönderdiniz. Lütfen bir süre bekleyip tekrar deneyin.",
         "TURNSTILE_REQUIRED": "Lütfen güvenlik doğrulamasını tamamlayın.",
         "TURNSTILE_FAILED": "Güvenlik doğrulaması başarısız. Lütfen tekrar deneyin.",
@@ -222,11 +222,14 @@
         "value": "sales@pigomass.com"
       },
       "phone": {
-        "title": "Telefon",
+        "title": "WhatsApp",
         "value": "+90 532 615 20 66"
       }
     },
     "responseTime": "Genellikle birkaç saat içinde yanıtlıyoruz."
+  },
+  "whatsapp": {
+    "floatLabel": "Bizimle iletişime geçin"
   },
   "cookies": {
     "banner": {

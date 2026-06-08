@@ -208,7 +208,7 @@
         "INVALID_EMAIL": "يرجى إدخال بريد إلكتروني صالح.",
         "FIELD_TOO_LONG": "رسالتك طويلة جداً. يرجى اختصارها.",
         "EMAIL_NOT_CONFIGURED": "خدمة البريد غير مهيأة بعد. يرجى الكتابة إلى sales@pigomass.com.",
-        "SMTP_AUTH_FAILED": "رفض خادم البريد المصادقة. اطلب من مسؤول Microsoft 365 تفعيل SMTP AUTH لـ sales@pigomass.com، أو اضبط RESEND_API_KEY.",
+        "SMTP_AUTH_FAILED": "فشلت مصادقة OAuth للبريد. تحقق من متغيرات SMTP_OAUTH_* أو اضبط RESEND_API_KEY.",
         "RATE_LIMITED": "طلبات كثيرة جداً. يرجى الانتظار قليلاً والمحاولة مرة أخرى.",
         "TURNSTILE_REQUIRED": "يرجى إكمال التحقق الأمني.",
         "TURNSTILE_FAILED": "فشل التحقق الأمني. يرجى المحاولة مرة أخرى.",
@@ -222,11 +222,14 @@
         "value": "sales@pigomass.com"
       },
       "phone": {
-        "title": "الهاتف",
+        "title": "واتساب",
         "value": "+90 532 615 20 66"
       }
     },
     "responseTime": "نرد عادة خلال بضع ساعات."
+  },
+  "whatsapp": {
+    "floatLabel": "تواصل معنا"
   },
   "cookies": {
     "banner": {

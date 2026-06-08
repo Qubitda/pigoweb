@@ -208,7 +208,7 @@
         "INVALID_EMAIL": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
         "FIELD_TOO_LONG": "Ihre Nachricht ist zu lang. Bitte kürzen Sie sie.",
         "EMAIL_NOT_CONFIGURED": "E-Mail-Dienst ist noch nicht konfiguriert. Bitte schreiben Sie an sales@pigomass.com.",
-        "SMTP_AUTH_FAILED": "Der Mailserver hat die Anmeldung abgelehnt. Bitten Sie Ihren Microsoft-365-Admin, SMTP AUTH für sales@pigomass.com zu aktivieren, oder konfigurieren Sie RESEND_API_KEY.",
+        "SMTP_AUTH_FAILED": "E-Mail-OAuth-Authentifizierung fehlgeschlagen. Prüfen Sie die SMTP_OAUTH_*-Variablen oder konfigurieren Sie RESEND_API_KEY.",
         "RATE_LIMITED": "Zu viele Anfragen. Bitte warten Sie einen Moment und versuchen Sie es erneut.",
         "TURNSTILE_REQUIRED": "Bitte schließen Sie die Sicherheitsprüfung ab.",
         "TURNSTILE_FAILED": "Sicherheitsprüfung fehlgeschlagen. Bitte versuchen Sie es erneut.",
@@ -222,11 +222,14 @@
         "value": "sales@pigomass.com"
       },
       "phone": {
-        "title": "Telefon",
+        "title": "WhatsApp",
         "value": "+90 532 615 20 66"
       }
     },
     "responseTime": "Wir antworten in der Regel innerhalb weniger Stunden."
+  },
+  "whatsapp": {
+    "floatLabel": "Kontaktieren Sie uns"
   },
   "cookies": {
     "banner": {
