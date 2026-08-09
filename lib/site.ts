@@ -11,9 +11,10 @@ export const siteLastUpdated = new Date("2026-06-01")
 
 export const contactEmail = "sales@pigomass.com"
 
-export const contactPhone = "+905326152066"
+/** Personal mobile intentionally omitted from public site (privacy). */
+export const contactPhone = ""
 
-export const contactWhatsAppUrl = `https://wa.me/${contactPhone.replace(/\D/g, "")}`
+export const contactWhatsAppUrl = `mailto:${contactEmail}`
 
 export const loginUrl = "https://demo.pigomass.com/"
 

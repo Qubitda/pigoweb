@@ -2,14 +2,13 @@
 
 import { useRef, useState } from "react"
 import { useLocale, useTranslations } from "next-intl"
-import { Loader2, Mail, Phone, Send } from "lucide-react"
+import { Loader2, Mail, Send } from "lucide-react"
 import { Link } from "@/i18n/navigation"
 import { Button } from "@/components/ui/button"
 import {
   TurnstileField,
   type TurnstileHandle,
 } from "@/components/turnstile-widget"
-import { contactWhatsAppUrl } from "@/lib/site"
 import { getTurnstileSiteKey, isTurnstileRequired } from "@/lib/turnstile"
 import { cn } from "@/lib/utils"
 
@@ -154,26 +153,6 @@ export function Contact() {
                     className="inline-block text-muted-foreground transition-colors hover:text-accent"
                   >
                     {t("info.email.value")}
-                  </a>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-4">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-accent/10">
-                  <Phone className="h-5 w-5 text-accent" />
-                </div>
-                <div>
-                  <p className="font-medium text-foreground">
-                    {t("info.phone.title")}
-                  </p>
-                  <a
-                    href={contactWhatsAppUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    dir="ltr"
-                    className="inline-block text-muted-foreground transition-colors hover:text-accent"
-                  >
-                    {t("info.phone.value")}
                   </a>
                 </div>
               </div>
